@@ -128,22 +128,52 @@ The hero background renders real-time 3D wireframe geometries via Three.js (pinn
 
 ---
 
+## 🚀 Live Deployment & GitHub Guide
+
+To deploy this portfolio to your GitHub repository (**`sandhiya-potfolio`**) and host it live for free with **GitHub Pages**:
+
+```bash
+# 1. Verify your remote repository
+git remote -v
+# Output should be:
+# origin  https://github.com/Sandhiya138/sandhiya-potfolio.git (fetch)
+# origin  https://github.com/Sandhiya138/sandhiya-potfolio.git (push)
+
+# 2. Push to GitHub main branch
+git push -u origin main
+```
+
+### Enable Free 1-Click Hosting on GitHub Pages:
+1. Go to your repository on GitHub: `https://github.com/Sandhiya138/sandhiya-potfolio`
+2. Click **Settings** (top tab) &rarr; **Pages** (left sidebar).
+3. Under **Branch**, select `main` and root `/ (root)`.
+4. Click **Save**.
+5. Within 60 seconds, your site is live at:  
+   👉 **`https://sandhiya138.github.io/sandhiya-potfolio/`**
+
+---
+
 ## 📂 Project Directory Structure
 
 ```text
 Sandhiya-Portfolio/
 ├── index.html                   # Semantic HTML5 single-page application
 ├── css/
-│   └── style.css                # Dark neon styling, CSS tokens, responsive grid, animations
+│   └── style.css                # Dark neon styling, horizontal carousel, cyber degrees terminal
 ├── js/
-│   └── main.js                  # Avatar interactions, Three.js 3D scene & Cyber Sparkle Trail
+│   └── main.js                  # Avatar interactions, Three.js 3D scene, ambient particles & carousel
 ├── assets/
 │   ├── avatar.png               # Standing transparent full-body avatar (Hero section)
 │   ├── docs/
 │   │   ├── Sandhiya_Purusothaman_Resume.pdf   # Verified downloadable resume
 │   │   ├── cert-aws.pdf         # AWS Foundations of Prompt Engineering certificate
 │   │   ├── cert-ibm.pdf         # IBM SkillsBuild Generative AI Fundamentals certificate
-│   │   └── cert-nptel.pdf       # NPTEL Cloud Computing Elite certificate
+│   │   ├── cert-nptel.pdf       # NPTEL Cloud Computing Elite certificate
+│   │   ├── cert-ncaci-research.pdf    # Placeholder/target for NCACI-26 certificate
+│   │   ├── cert-mriet-research.pdf    # Placeholder/target for MRIET 2026 certificate
+│   │   ├── cert-internship-wings.pdf  # Placeholder/target for Wings Technocrats certificate
+│   │   ├── cert-internship-codsoft.pdf# Placeholder/target for CodSoft certificate
+│   │   └── cert-internship-infinityloop.pdf # Placeholder/target for Infinity Loop certificate
 │   └── images/
 │       ├── sandhiya-avatar.png  # Profile avatar (About section)
 │       ├── project-inventory.png# Real Inventory System dashboard screenshot
@@ -152,6 +182,11 @@ Sandhiya-Portfolio/
 │       ├── cert-novitech.png    # Real NoviTech UI/UX Design certificate image
 │       ├── cert-ibm.svg         # IBM SkillsBuild certificate graphic
 │       ├── cert-aws.svg         # AWS Training & Certification graphic
-│       └── cert-nptel.svg       # NPTEL Elite certificate graphic
+│       ├── cert-nptel.svg       # NPTEL Elite certificate graphic
+│       ├── cert-ncaci-research.svg # NCACI-26 Research Presentation badge
+│       ├── cert-mriet-research.svg # MRIET 2026 Research Presentation badge
+│       ├── cert-internship-wings.svg # Wings Technocrats ML certificate badge
+│       ├── cert-internship-codsoft.svg # CodSoft Python certificate badge
+│       └── cert-internship-infinityloop.svg # Infinity Loop Web certificate badge
 └── README.md                    # Project documentation & interview explanation guide
 ```
