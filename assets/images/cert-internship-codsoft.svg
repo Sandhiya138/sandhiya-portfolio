@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bgCodSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="50%" stop-color="#141a0d"/>
+      <stop offset="100%" stop-color="#07090f"/>
+    </linearGradient>
+    <linearGradient id="gradCodSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b6ff3b"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="url(#bgCodSoft)"/>
+  <rect x="24" y="24" width="752" height="512" rx="12" fill="none" stroke="url(#gradCodSoft)" stroke-width="2" opacity="0.85"/>
+  <rect x="36" y="36" width="728" height="488" rx="8" fill="none" stroke="#172233" stroke-width="1"/>
+
+  <path d="M 24 56 L 24 24 L 56 24" fill="none" stroke="#b6ff3b" stroke-width="4"/>
+  <path d="M 776 56 L 776 24 L 744 24" fill="none" stroke="#b6ff3b" stroke-width="4"/>
+  <path d="M 24 504 L 24 536 L 56 536" fill="none" stroke="#b6ff3b" stroke-width="4"/>
+  <path d="M 776 504 L 776 536 L 744 536" fill="none" stroke="#b6ff3b" stroke-width="4"/>
+
+  <rect x="270" y="60" width="260" height="32" rx="16" fill="#1b2911" stroke="#b6ff3b" stroke-width="1"/>
+  <text x="400" y="81" font-family="'Space Grotesk', sans-serif" font-size="11.5" font-weight="700" fill="#b6ff3b" letter-spacing="2" text-anchor="middle">SOFTWARE INTERNSHIP CREDENTIAL</text>
+
+  <text x="400" y="136" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">CODSOFT</text>
+  <text x="400" y="160" font-family="'Inter', sans-serif" font-size="13" fill="#8ba0b5" text-anchor="middle">Software &amp; Web Development Program</text>
+
+  <text x="400" y="210" font-family="'Space Grotesk', sans-serif" font-size="14.5" font-weight="600" fill="#00f0ff" text-anchor="middle" letter-spacing="2.5">CERTIFICATE OF INTERNSHIP COMPLETION</text>
+  <line x1="280" y1="224" x2="520" y2="224" stroke="#00f0ff" stroke-width="1.5" opacity="0.6"/>
+
+  <text x="400" y="260" font-family="'Inter', sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">This is awarded to</text>
+  
+  <text x="400" y="306" font-family="'Space Grotesk', sans-serif" font-size="30" font-weight="800" fill="#b6ff3b" text-anchor="middle">Sandhiya Purusothaman</text>
+  <text x="400" y="334" font-family="'Inter', sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">For outstanding performance during the internship</text>
+
+  <text x="400" y="372" font-family="'Inter', sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">as</text>
+
+  <rect x="180" y="392" width="440" height="42" rx="6" fill="#1b2911" stroke="#b6ff3b" stroke-width="1"/>
+  <text x="400" y="418" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Python Programming Intern</text>
+
+  <text x="400" y="458" font-family="'Inter', sans-serif" font-size="12.5" fill="#8ba0b5" text-anchor="middle">Built 5 modular Python applications applying OOP, file handling, and design patterns.</text>
+
+  <line x1="80" y1="488" x2="720" y2="488" stroke="#1e293b" stroke-width="1"/>
+  <text x="100" y="512" font-family="'Space Grotesk', monospace" font-size="11" fill="#b6ff3b">PERIOD: JUN 2025 – JUL 2025</text>
+  <text x="700" y="512" font-family="'Space Grotesk', monospace" font-size="11" fill="#00f0ff" text-anchor="end">DOMAIN: PYTHON SOFTWARE ENGINEERING</text>
+</svg>

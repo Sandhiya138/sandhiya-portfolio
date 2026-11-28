@@ -1,0 +1,1837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sandhiya Purusothaman | Software Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Sandhiya Purusothaman, an MCA student at Knowledge Institute of Technology, Salem, targeting Software Developer roles in full-stack engineering and applied ML.">
+  <meta name="keywords" content="Sandhiya Purusothaman, Software Developer, MCA, Knowledge Institute of Technology, Full Stack, Java, Python, Machine Learning, Portfolio">
+  <meta name="author" content="Sandhiya Purusothaman">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Sandhiya Purusothaman | Software Developer Portfolio">
+  <meta property="og:description" content="MCA student targeting Software Developer roles. Full-stack development, applied ML, internships, and research papers.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Space Grotesk (Headings) and Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Three.js Library loaded from cdnjs CDN with pinned version r128 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Main Stylesheet (Dark Neon / Futuristic Theme) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Full-Page Global Ambient Cyber Particles Background -->
+  <canvas id="ambient-particles-canvas" class="ambient-particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- =================================================================
+       ACCESSIBILITY: Skip to main content link
+       ================================================================= -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =================================================================
+       STICKY NAVIGATION BAR
+       Features: Active-section highlight, neon indicators,
+       mobile drawer menu, and resume action
+       ================================================================= -->
+  <header class="header" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand" aria-label="Sandhiya Purusothaman Home">
+        <span class="brand-bracket">&lt;</span>
+        <span class="brand-name">Sandhiya.P</span>
+        <span class="brand-bracket">/&gt;</span>
+        <span class="brand-neon-dot" aria-hidden="true"></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#internships" class="nav-link">Internships</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li class="nav-item"><a href="#research" class="nav-link">Research</a></li>
+          <li class="nav-item"><a href="#achievements" class="nav-link">NSS &amp; Honors</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Button & Mobile Menu Toggle -->
+      <div class="nav-actions">
+        <a href="assets/docs/Sandhiya_Purusothaman_Resume.pdf" download="Sandhiya_Purusothaman_Resume.pdf" class="btn btn-outline btn-sm nav-resume-btn" aria-label="Download Sandhiya's Resume">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <!-- Mobile hamburger button -->
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =================================================================
+       MAIN CONTENT
+       ================================================================= -->
+  <main id="main-content">
+
+    <!-- ===============================================================
+         HERO SECTION (THREE.JS WIREFRAME CANVAS & INTERACTIVE AVATAR)
+         - Full-screen canvas with 3D wireframe shapes
+         - Interactive standing avatar (assets/avatar.png) with breathing, waving, jumping & mouse tilt
+         - Neon speech bubble with auto-rotating dialogue
+         - Soft neon glow ground shadow scaling with avatar breathing
+         - Glitch / neon flicker name: Sandhiya Purusothaman
+         - Typing line: "Learning. Building. Evolving."
+         - CTA buttons: "View Projects" and "Download Resume"
+         =============================================================== -->
+    <section class="section hero-section" id="hero">
+      
+      <!-- Three.js 3D WebGL Canvas Layer -->
+      <canvas id="hero-three-canvas" class="hero-three-canvas" aria-hidden="true"></canvas>
+
+      <!-- Foreground Content Layer: 2-column layout on Desktop, 1-column on Mobile -->
+      <div class="container hero-container">
+        
+        <!-- Left Column: Hero Text & Information -->
+        <div class="hero-content">
+          
+          <!-- System Status Tag -->
+          <div class="hero-status-pill">
+            <span class="status-pulse-dot" aria-hidden="true"></span>
+            <span class="status-text">SYSTEM ONLINE &bull; MCA CANDIDATE 2025-2027</span>
+          </div>
+
+          <!-- Candidate Name with Neon Glitch Effect -->
+          <h1 class="hero-glitch-name" data-text="Sandhiya Purusothaman">
+            Sandhiya Purusothaman
+          </h1>
+
+          <!-- Role Subtitle -->
+          <h2 class="hero-subtitle">
+            <span class="accent-cyan">Aspiring Software Developer</span>
+            <span class="separator-slash">/</span>
+            <span class="accent-lime">Full-Stack &amp; Applied ML</span>
+          </h2>
+
+          <!-- Typing Dynamic Line -->
+          <div class="hero-typing-box" aria-live="polite">
+            <span class="typing-prefix">&gt;</span>
+            <span class="typing-output" id="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">_</span>
+          </div>
+
+          <!-- Short intro strictly verified from resume -->
+          <p class="hero-description">
+            MCA student at Knowledge Institute of Technology, Salem (CGPA 8.73, graduating May 2027) with a technical base in full-stack development and applied ML. Three internships, two presented research papers, and end-to-end software projects.
+          </p>
+
+          <!-- Call To Action Buttons with Neon Glow -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary" aria-label="Navigate to Projects Section">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            
+            <a href="assets/docs/Sandhiya_Purusothaman_Resume.pdf" download="Sandhiya_Purusothaman_Resume.pdf" class="btn btn-lime" aria-label="Download Sandhiya's Resume PDF">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <!-- Quick Metadata Badges with Verified Facts -->
+          <div class="hero-meta-row">
+            <div class="meta-pill">
+              <span class="meta-icon-cyan">&bull;</span>
+              <span>Knowledge Institute of Technology, Salem &bull; <strong>CGPA: 8.73</strong></span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-icon-lime">&bull;</span>
+              <span>MCA <strong>2025&ndash;2027</strong> &bull; B.Sc. CS <strong>74.3%</strong></span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Standing Avatar with Speech Bubble & Ground Glow -->
+        <div class="hero-avatar-wrapper" id="hero-avatar-wrapper">
+          
+          <!-- Neon Speech Bubble with pointing tail -->
+          <div class="avatar-speech-bubble" id="avatar-speech-bubble" role="button" tabindex="0" aria-live="polite" aria-label="Sandhiya's speech bubble. Tap or click to see another message.">
+            <span class="speech-text" id="avatar-speech-text">Hi, I'm Sandhiya 👋</span>
+            <span class="speech-tail" aria-hidden="true"></span>
+          </div>
+
+          <!-- Standing Avatar Character Stage (with mouse tilt & ground shadow) -->
+          <div class="avatar-stage" id="avatar-stage">
+            <div class="avatar-character is-waving" id="avatar-character" tabindex="0" role="button" aria-label="Sandhiya's interactive standing avatar. Click or tap to make her jump, spin 180°, and speak.">
+              <img src="assets/avatar.png" alt="Sandhiya Purusothaman - Full Body Standing Avatar" class="avatar-img" id="avatar-img" loading="eager" draggable="false">
+            </div>
+
+            <!-- Soft Neon Glow Ellipse Ground Shadow -->
+            <div class="avatar-ground-shadow" id="avatar-ground-shadow" aria-hidden="true"></div>
+          </div>
+
+          <!-- Click / Touch Hint -->
+          <div class="avatar-click-hint" id="avatar-click-hint" aria-hidden="true">
+            <span class="hint-sparkle">✦</span> Click or Touch to interact!
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" class="hero-scroll-btn" aria-label="Scroll down to About section">
+        <span class="scroll-label">EXPLORE</span>
+        <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ===============================================================
+         ABOUT SECTION
+         Academic profile, narrative summary, and verified education history
+         =============================================================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 01 &bull; BACKGROUND</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Profile Card -->
+          <div class="about-card-profile reveal-item">
+            <div class="profile-image-box">
+              <img src="assets/images/sandhiya-avatar.png" alt="Sandhiya Purusothaman Developer Avatar" class="profile-avatar" loading="lazy">
+              <div class="profile-neon-ring" aria-hidden="true"></div>
+            </div>
+            <div class="profile-details">
+              <h3 class="profile-name">Sandhiya Purusothaman</h3>
+              <p class="profile-role">Master of Computer Applications (MCA)</p>
+              <div class="profile-status">
+                <span class="status-dot-lime" aria-hidden="true"></span>
+                <span>Knowledge Institute of Technology, Salem</span>
+              </div>
+            </div>
+            
+            <div class="profile-highlights">
+              <div class="highlight-item">
+                <span class="hl-number text-cyan">8.73</span>
+                <span class="hl-desc">MCA CGPA (Aug 2025 &ndash; May 2027)</span>
+              </div>
+              <div class="highlight-item">
+                <span class="hl-number text-lime">74.3%</span>
+                <span class="hl-desc">B.Sc. Computer Science (2022&ndash;2025)</span>
+              </div>
+              <div class="highlight-item">
+                <span class="hl-number text-cyan">3</span>
+                <span class="hl-desc">Industry Internships (ML, Python, Web)</span>
+              </div>
+              <div class="highlight-item">
+                <span class="hl-number text-lime">2</span>
+                <span class="hl-desc">Research Papers Presented</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Narrative -->
+          <div class="about-card-text reveal-item">
+            <h3 class="about-heading">
+              Grounded in fundamentals, engineering modern solutions, <span class="accent-cyan">always evolving</span>.
+            </h3>
+            
+            <p class="about-paragraph">
+              MCA student (CGPA 8.73, graduating May 2027) at Knowledge Institute of Technology, Salem, with a technical base in full-stack development and applied ML. Three internships (Web, Python, ML), two research papers presented, and projects built end to end.
+            </p>
+
+            <p class="about-paragraph">
+              Led a community outreach initiative as an NSS volunteer and have experience presenting technical work to audiences. Interested in building user-focused products that connect technical and business needs.
+            </p>
+
+            <!-- Visual Academic Degrees & Milestones Terminal -->
+            <div class="education-block">
+              <div class="edu-terminal-header">
+                <span class="edu-terminal-dot text-cyan"></span>
+                <span class="edu-terminal-dot text-lime"></span>
+                <span class="edu-terminal-dot"></span>
+                <span class="edu-terminal-title">// ACADEMIC CREDENTIALS &amp; DEGREES</span>
+              </div>
+
+              <div class="academic-cards-grid">
+                
+                <!-- Degree 1: MCA -->
+                <div class="academic-card active-degree">
+                  <div class="academic-card-top">
+                    <span class="degree-badge text-cyan">POSTGRADUATE &bull; ACTIVE</span>
+                    <span class="degree-cgpa-pill text-cyan">CGPA 8.73</span>
+                  </div>
+                  <h4 class="degree-title">Master of Computer Applications (MCA)</h4>
+                  <div class="degree-institution">Knowledge Institute of Technology, Salem</div>
+                  <div class="degree-period">Aug 2025 &mdash; May 2027 (Expected Graduation)</div>
+                  
+                  <!-- Visual CGPA Meter -->
+                  <div class="cgpa-bar-wrapper" aria-label="CGPA 8.73 out of 10">
+                    <div class="cgpa-bar-fill" style="width: 87.3%;"></div>
+                  </div>
+                  <div class="degree-tags">
+                    <span class="edu-tag">Full-Stack Development</span>
+                    <span class="edu-tag">Applied Machine Learning</span>
+                    <span class="edu-tag">RESTful Microservices</span>
+                  </div>
+                </div>
+
+                <!-- Degree 2: B.Sc. Computer Science -->
+                <div class="academic-card">
+                  <div class="academic-card-top">
+                    <span class="degree-badge text-lime">GRADUATED &bull; DISTINCTION</span>
+                    <span class="degree-cgpa-pill text-lime">74.3%</span>
+                  </div>
+                  <h4 class="degree-title">B.Sc. Computer Science</h4>
+                  <div class="degree-institution">Jairam Arts and Science College, Salem</div>
+                  <div class="degree-period">2022 &mdash; 2025</div>
+                  
+                  <!-- Visual Score Meter -->
+                  <div class="cgpa-bar-wrapper" aria-label="Consolidated Score 74.3%">
+                    <div class="cgpa-bar-fill lime-fill" style="width: 74.3%;"></div>
+                  </div>
+                  <div class="degree-tags">
+                    <span class="edu-tag tag-award">🏆 Best Academic Excellence Award</span>
+                    <span class="edu-tag">OOP &amp; Core CS</span>
+                    <span class="edu-tag">Database Systems</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Foundational Schooling Milestones Strip -->
+              <div class="schooling-milestones-row">
+                <span class="milestones-label">FOUNDATIONAL SCHOOLING:</span>
+                <div class="milestone-badge">
+                  <span class="m-grade">HSC (12th) &bull; 75.5%</span>
+                  <span class="m-school">Jayarani Girls Hr. Sec. School (2021&ndash;2022)</span>
+                </div>
+                <div class="milestone-badge">
+                  <span class="m-grade">SSLC (10th) &bull; 65%</span>
+                  <span class="m-school">Jayarani Girls Hr. Sec. School (2019&ndash;2020)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Core Principles -->
+            <div class="principles-group">
+              <span class="principle-pill">Object-Oriented Programming (OOP)</span>
+              <span class="principle-pill">Data Structures &amp; Algorithms</span>
+              <span class="principle-pill">Problem Solving</span>
+              <span class="principle-pill">Spring Boot &amp; REST APIs</span>
+              <span class="principle-pill">Applied Machine Learning</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         INTERNSHIP EXPERIENCE SECTION
+         Verified internships:
+         1. Wings Technocrats (Jun 2026)
+         2. CodSoft (Jun–Jul 2025)
+         3. Infinity Loop Solutions (Jun–Jul 2024)
+         =============================================================== -->
+    <section class="section internships-section" id="internships">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 02 &bull; WORK EXPERIENCE &amp; CERTIFICATIONS</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <p class="section-subtitle">Practical industry experience applying machine learning models, modular Python programming, and responsive web development. Includes verifiable completion certificates.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="internships-grid">
+          
+          <!-- Internship 1: Wings Technocrats -->
+          <article class="internship-card reveal-item">
+            <div class="internship-status-strip">
+              <span class="badge-role-tag text-cyan">APPLIED MACHINE LEARNING</span>
+              <span class="internship-date">Jun 2026</span>
+            </div>
+
+            <div class="internship-company-row">
+              <div class="company-logo-badge cyan-glow">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="internship-role">Machine Learning Intern</h3>
+                <div class="internship-company-name">Wings Technocrats</div>
+              </div>
+            </div>
+
+            <p class="internship-desc">
+              Applied data preprocessing, feature engineering, and predictive model training using Python, Pandas, NumPy, and Scikit-learn.
+            </p>
+
+            <div class="internship-tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Feature Engineering</span>
+            </div>
+
+            <div class="internship-action-row">
+              <button class="btn btn-sm btn-outline cert-modal-trigger" data-cert-key="internship-wings" aria-label="View Wings Technocrats Internship Certificate">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"/>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                </svg>
+                <span>View Certificate</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Internship 2: CodSoft -->
+          <article class="internship-card reveal-item">
+            <div class="internship-status-strip">
+              <span class="badge-role-tag text-lime">SOFTWARE DEVELOPMENT</span>
+              <span class="internship-date">Jun 2025 &ndash; Jul 2025</span>
+            </div>
+
+            <div class="internship-company-row">
+              <div class="company-logo-badge lime-glow">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="internship-role">Python Programming Intern</h3>
+                <div class="internship-company-name">CodSoft (Online)</div>
+              </div>
+            </div>
+
+            <p class="internship-desc">
+              Delivered 5 standalone Python software applications (Calculator, To-Do List, Password Generator, Rock-Paper-Scissors, Contact Book) leveraging OOP, file handling, and modular architectures.
+            </p>
+
+            <div class="internship-tech-stack">
+              <span class="tech-tag">Python 3</span>
+              <span class="tech-tag">OOP</span>
+              <span class="tech-tag">File I/O</span>
+              <span class="tech-tag">Modular Design</span>
+              <span class="tech-tag">Algorithms</span>
+            </div>
+
+            <div class="internship-action-row">
+              <button class="btn btn-sm btn-outline cert-modal-trigger" data-cert-key="internship-codsoft" aria-label="View CodSoft Internship Certificate">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"/>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                </svg>
+                <span>View Certificate</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Internship 3: Infinity Loop Solutions -->
+          <article class="internship-card reveal-item">
+            <div class="internship-status-strip">
+              <span class="badge-role-tag text-cyan">FRONTEND ARCHITECTURE</span>
+              <span class="internship-date">Jun 2024 &ndash; Jul 2024</span>
+            </div>
+
+            <div class="internship-company-row">
+              <div class="company-logo-badge cyan-glow">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="internship-role">Web Development Intern</h3>
+                <div class="internship-company-name">Infinity Loop Solutions</div>
+              </div>
+            </div>
+
+            <p class="internship-desc">
+              Built responsive web pages with semantic HTML, CSS, and vanilla JavaScript; enhanced cross-browser performance and refactored codebase for faster rendering.
+            </p>
+
+            <div class="internship-tech-stack">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Responsive UI</span>
+              <span class="tech-tag">Web Performance</span>
+            </div>
+
+            <div class="internship-action-row">
+              <button class="btn btn-sm btn-outline cert-modal-trigger" data-cert-key="internship-infinityloop" aria-label="View Infinity Loop Solutions Internship Certificate">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"/>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                </svg>
+                <span>View Certificate</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         SKILLS SECTION
+         Strictly matching provided skills list:
+         - Languages: Java, Python, JavaScript, C
+         - Frontend: React, Next.js, Redux, HTML, CSS
+         - Backend & APIs: Spring Boot, REST APIs, CRUD
+         - Databases: MySQL (SQL), MongoDB (basics)
+         - Data & AI/ML: Pandas, NumPy, Scikit-learn, Generative AI Fundamentals, Prompt Engineering
+         - Core CS & Tools: OOP, DSA, Problem Solving, GitHub, VS Code
+         =============================================================== -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 03 &bull; TECHNICAL CAPABILITIES</span>
+          <h2 class="section-title">Skills &amp; Competencies</h2>
+          <p class="section-subtitle">Verified proficiencies acquired through academic programs, internships, and project engineering.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Interactive Domain Filter Tabs -->
+        <div class="skills-filter-bar reveal-item" role="tablist" aria-label="Filter technical skills by domain">
+          <button class="skill-tab-btn active" data-category="all" role="tab" aria-selected="true">All Domains</button>
+          <button class="skill-tab-btn" data-category="languages" role="tab" aria-selected="false">Languages</button>
+          <button class="skill-tab-btn" data-category="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button class="skill-tab-btn" data-category="backend" role="tab" aria-selected="false">Backend &amp; APIs</button>
+          <button class="skill-tab-btn" data-category="aiml" role="tab" aria-selected="false">AI / ML &amp; Data</button>
+          <button class="skill-tab-btn" data-category="databases" role="tab" aria-selected="false">Databases &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Group 1: Programming Languages -->
+          <div class="skill-category-card reveal-item" data-category="languages">
+            <div class="category-header">
+              <div class="category-icon-box cyan-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <h3 class="category-title">Languages</h3>
+            </div>
+            
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">Java</span>
+                <span class="skill-level">Core OOP, Backend &amp; Applications</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">Python</span>
+                <span class="skill-level">OOP, Data Preprocessing, ML</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-level">Frontend Logic, Dynamic AJAX, DOM</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">C</span>
+                <span class="skill-level">Foundational Programming &amp; Logic</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 2: Frontend -->
+          <div class="skill-category-card reveal-item" data-category="frontend">
+            <div class="category-header">
+              <div class="category-icon-box lime-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <h3 class="category-title">Frontend</h3>
+            </div>
+
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">React</span>
+                <span class="skill-level">Component Architecture &amp; UI</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">Next.js</span>
+                <span class="skill-level">Modern React Web Framework</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">Redux</span>
+                <span class="skill-level">Centralized State Management</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">HTML &amp; CSS</span>
+                <span class="skill-level">Semantic Structure &amp; Responsive Layouts</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 3: Backend & APIs -->
+          <div class="skill-category-card reveal-item" data-category="backend">
+            <div class="category-header">
+              <div class="category-icon-box cyan-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                </svg>
+              </div>
+              <h3 class="category-title">Backend &amp; APIs</h3>
+            </div>
+
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">Spring Boot</span>
+                <span class="skill-level">Robust REST API Backend Services</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">REST APIs</span>
+                <span class="skill-level">Modular Web Services Architecture</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">CRUD Operations</span>
+                <span class="skill-level">Create, Read, Update, Delete Workflows</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 4: Databases -->
+          <div class="skill-category-card reveal-item" data-category="databases">
+            <div class="category-header">
+              <div class="category-icon-box lime-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 7c0-2 4-3 8-3s8 1 8 3v10c0 2-4 3-8 3s-8-1-8-3V7z"/>
+                  <path d="M4 12c0 2 4 3 8 3s8-1 8-3"/>
+                </svg>
+              </div>
+              <h3 class="category-title">Databases</h3>
+            </div>
+
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">MySQL (SQL)</span>
+                <span class="skill-level">Relational Schemas, Queries &amp; Data Integrity</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">MongoDB (basics)</span>
+                <span class="skill-level">Document Collections &amp; NoSQL Basics</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 5: Data & AI/ML -->
+          <div class="skill-category-card reveal-item" data-category="aiml">
+            <div class="category-header">
+              <div class="category-icon-box cyan-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="3"/>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                </svg>
+              </div>
+              <h3 class="category-title">Data &amp; AI / ML</h3>
+            </div>
+
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">Pandas &amp; NumPy</span>
+                <span class="skill-level">Data Preprocessing &amp; Numerical Operations</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">Scikit-learn</span>
+                <span class="skill-level">Model Building, Feature Engineering</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">Generative AI Fundamentals</span>
+                <span class="skill-level">Foundation Models &amp; LLM Concepts</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">Prompt Engineering</span>
+                <span class="skill-level">Context Conditioning &amp; Prompt Design</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 6: Core CS & Tools -->
+          <div class="skill-category-card reveal-item" data-category="databases">
+            <div class="category-header">
+              <div class="category-icon-box lime-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <h3 class="category-title">Core CS &amp; Tools</h3>
+            </div>
+
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">OOP</span>
+                <span class="skill-level">Object-Oriented Programming Principles</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">Data Structures &amp; Algorithms</span>
+                <span class="skill-level">Core Problem Solving &amp; Logic</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-lime"></span>
+                <span class="skill-name">Problem Solving</span>
+                <span class="skill-level">Algorithmic Analytical Thinking</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-bullet-cyan"></span>
+                <span class="skill-name">GitHub &amp; VS Code</span>
+                <span class="skill-level">Version Control &amp; Code Engineering</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         PROJECTS SECTION
+         1. Inventory Management System (Java, Spring Boot, React, Redux, Jan–Apr 2026)
+         2. Eco-Watt - Smart Energy Monitor & Solar Advisor (Hackathon CCL 2.0, Sept 2026, SDG 7)
+         3. Job Portal Website (PHP, MySQL, HTML, CSS, JavaScript, AJAX, Dec 2024 – Mar 2025)
+         =============================================================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 04 &bull; FEATURED WORK</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Real-world applications engineered with modular codebases, secure backends, and responsive user interfaces. Navigate horizontally below or use arrow buttons.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Horizontal Projects Carousel Navigation Header -->
+        <div class="projects-carousel-header reveal-item">
+          <div class="carousel-status-info">
+            <span class="carousel-live-pill">
+              <span class="pulse-dot-lime"></span>
+              <span>HORIZONTAL SHOWCASE</span>
+            </span>
+            <div class="carousel-counter-box" aria-live="polite">
+              <strong id="carousel-current-slide" class="text-cyan">01</strong>
+              <span class="counter-sep">/</span>
+              <span id="carousel-total-slides">03</span>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-nav-btn prev-btn" id="project-prev-btn" aria-label="Previous project">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="carousel-dots-list" id="carousel-dots" role="tablist" aria-label="Project slide navigation">
+              <button class="carousel-dot active" data-index="0" role="tab" aria-selected="true" aria-label="Slide 1: Inventory Management System"></button>
+              <button class="carousel-dot" data-index="1" role="tab" aria-selected="false" aria-label="Slide 2: Eco-Watt"></button>
+              <button class="carousel-dot" data-index="2" role="tab" aria-selected="false" aria-label="Slide 3: Job Portal Website"></button>
+            </div>
+            <button class="carousel-nav-btn next-btn" id="project-next-btn" aria-label="Next project">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Horizontal Scroll Snap Track -->
+        <div class="projects-carousel-track" id="projects-carousel-track" tabindex="0" role="region" aria-label="Projects horizontal carousel">
+          
+          <!-- PROJECT 1: Inventory Management System -->
+          <article class="project-card reveal-item" data-project-slide="0">
+            <div class="project-media-wrapper">
+              <img src="assets/images/project-inventory.png" alt="Inventory Management System Dashboard Screenshot" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <div class="overlay-buttons">
+                  <a href="https://sandhiya138.github.io/inventory-management-system/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-lime" aria-label="Open Live Deployment of Inventory Management System">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="5 3 19 12 5 21 5 3"/>
+                    </svg>
+                    <span>Live Deployment</span>
+                  </a>
+                  <a href="https://github.com/Sandhiya138/inventory-management-system" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" aria-label="View Inventory Management System on GitHub">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                    <span>GitHub Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="project-tag-cyan">Java &bull; Spring Boot &bull; React &bull; Redux</span>
+                <span class="project-featured-flag">Jan 2026 &ndash; Apr 2026</span>
+              </div>
+              
+              <h3 class="project-title">Inventory Management System</h3>
+              
+              <p class="project-desc">
+                Built a full-stack inventory app to replace manual stock tracking, with a Spring Boot REST backend and React frontend covering full CRUD, real-time stock tracking, and low-stock alerts. Designed search, filter, and inline-edit workflows in a responsive interface so users can find and update items quickly; managed state with Redux.
+              </p>
+
+              <div class="project-features">
+                <div class="feature-item">
+                  <span class="feature-check text-cyan">&#10003;</span>
+                  <span>Spring Boot REST backend covering full CRUD operations &amp; stock management.</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-check text-lime">&#10003;</span>
+                  <span>React frontend with centralized Redux state management.</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-check text-cyan">&#10003;</span>
+                  <span>Search, filter, and inline-edit workflows with automated low-stock alerts.</span>
+                </div>
+              </div>
+
+              <!-- Tech Stack Badges -->
+              <div class="tech-stack-group" aria-label="Technologies used">
+                <span class="tech-pill">Java</span>
+                <span class="tech-pill">Spring Boot</span>
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">Redux</span>
+                <span class="tech-pill">REST APIs</span>
+                <span class="tech-pill">CRUD</span>
+              </div>
+
+              <!-- Action Link Row: Live Deployment + Interactive Simulator + GitHub -->
+              <div class="project-links-row">
+                <a href="https://sandhiya138.github.io/inventory-management-system/" target="_blank" rel="noopener noreferrer" class="link-action lime-link" aria-label="Launch Live Deployment URL">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="5 3 19 12 5 21 5 3"/>
+                  </svg>
+                  <span>🚀 Live Deployment</span>
+                </a>
+
+                <a href="#projects" class="link-action cyan-link demo-trigger" data-project="inventory" aria-label="Open Interactive Simulator Demo Modal">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                  </svg>
+                  <span>⚡ Simulator Demo</span>
+                </a>
+                
+                <a href="https://github.com/Sandhiya138/inventory-management-system" target="_blank" rel="noopener noreferrer" class="link-action subtle-link" aria-label="View source code on GitHub">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>GitHub Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Eco-Watt - Smart Energy Monitor & Solar Advisor -->
+          <article class="project-card reveal-item" data-project-slide="1">
+            <div class="project-media-wrapper">
+              <img src="assets/images/project-ecowatt.svg" alt="Eco-Watt Smart Energy Monitor & Solar Advisor Dashboard" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <div class="overlay-buttons">
+                  <a href="https://sandhiya138.github.io/ecowatt-smart-energy/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-lime" aria-label="Open Live Deployment of Eco-Watt">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="5 3 19 12 5 21 5 3"/>
+                    </svg>
+                    <span>Live Deployment</span>
+                  </a>
+                  <a href="https://github.com/Sandhiya138/ecowatt-smart-energy" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" aria-label="View Eco-Watt repository on GitHub">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                    <span>GitHub Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="project-tag-lime">Hackathon Project CCL 2.0</span>
+                <span class="project-featured-flag">Sept &ndash; 2026 &bull; UN SDG 7</span>
+              </div>
+              
+              <h3 class="project-title">Eco-Watt &mdash; Smart Energy Monitor &amp; Solar Advisor</h3>
+              
+              <p class="project-desc">
+                Built a smart energy monitoring solution that also gives users solar energy advice, aligned with UN SDG 7 (Affordable and Clean Energy). Features intelligent telemetry monitoring and clean solar adoption guidance.
+              </p>
+
+              <div class="project-features">
+                <div class="feature-item">
+                  <span class="feature-check text-lime">&#10003;</span>
+                  <span>Smart energy monitoring solution with real-time wattage analytics.</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-check text-cyan">&#10003;</span>
+                  <span>Solar energy advisory insights promoting sustainable power consumption.</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-check text-lime">&#10003;</span>
+                  <span>Directly aligned with UN Sustainable Development Goal 7 (Affordable and Clean Energy).</span>
+                </div>
+              </div>
+
+              <!-- Tech Stack Badges -->
+              <div class="tech-stack-group" aria-label="Technologies used">
+                <span class="tech-pill">Smart Energy Telemetry</span>
+                <span class="tech-pill">Solar Advisor Analytics</span>
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">UN SDG 7</span>
+              </div>
+
+              <!-- Action Link Row: Live Deployment + Interactive Simulator + GitHub -->
+              <div class="project-links-row">
+                <a href="https://sandhiya138.github.io/ecowatt-smart-energy/" target="_blank" rel="noopener noreferrer" class="link-action lime-link" aria-label="Launch Live Deployment URL">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="5 3 19 12 5 21 5 3"/>
+                  </svg>
+                  <span>🚀 Live Deployment</span>
+                </a>
+
+                <a href="#projects" class="link-action cyan-link demo-trigger" data-project="ecowatt" aria-label="Open Live Demo Modal">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                  </svg>
+                  <span>⚡ Simulator Demo</span>
+                </a>
+
+                <a href="https://github.com/Sandhiya138/ecowatt-smart-energy" target="_blank" rel="noopener noreferrer" class="link-action subtle-link" aria-label="View Eco-Watt repository on GitHub">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>GitHub Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Job Portal Website -->
+          <article class="project-card reveal-item" data-project-slide="2">
+            <div class="project-media-wrapper">
+              <img src="assets/images/project-jobportal.svg" alt="Job Portal Candidate & Recruiter Dashboard" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <div class="overlay-buttons">
+                  <a href="https://sandhiya138.github.io/job-portal-website/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-lime" aria-label="Open Live Deployment of Job Portal">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="5 3 19 12 5 21 5 3"/>
+                    </svg>
+                    <span>Live Deployment</span>
+                  </a>
+                  <a href="https://github.com/Sandhiya138/job-portal-website" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" aria-label="View Job Portal code on GitHub">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                    <span>GitHub Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="project-tag-cyan">PHP &bull; MySQL &bull; HTML &bull; CSS &bull; JavaScript &bull; AJAX</span>
+                <span class="project-featured-flag">Dec 2024 &ndash; Mar 2025</span>
+              </div>
+              
+              <h3 class="project-title">Job Portal Website</h3>
+              
+              <p class="project-desc">
+                Built a two-sided platform for candidates and employers with user authentication and role-based dashboards. Implemented resume upload, application tracking, employer job posting, and AJAX-based dynamic search and filtering.
+              </p>
+
+              <div class="project-features">
+                <div class="feature-item">
+                  <span class="feature-check text-cyan">&#10003;</span>
+                  <span>Two-sided platform with role-based dashboards for candidates &amp; employers.</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-check text-lime">&#10003;</span>
+                  <span>Resume upload, application status tracking, and employer posting.</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-check text-cyan">&#10003;</span>
+                  <span>AJAX-based dynamic search and filtering for responsive job discovery.</span>
+                </div>
+              </div>
+
+              <!-- Tech Stack Badges -->
+              <div class="tech-stack-group" aria-label="Technologies used">
+                <span class="tech-pill">PHP</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">AJAX</span>
+                <span class="tech-pill">HTML</span>
+                <span class="tech-pill">CSS</span>
+              </div>
+
+              <!-- Action Link Row: Live Deployment + Interactive Simulator + GitHub -->
+              <div class="project-links-row">
+                <a href="https://sandhiya138.github.io/job-portal-website/" target="_blank" rel="noopener noreferrer" class="link-action lime-link" aria-label="Launch Live Deployment URL">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="5 3 19 12 5 21 5 3"/>
+                  </svg>
+                  <span>🚀 Live Deployment</span>
+                </a>
+
+                <a href="#projects" class="link-action cyan-link demo-trigger" data-project="jobportal" aria-label="Open Live Demo Modal">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                  </svg>
+                  <span>⚡ Simulator Demo</span>
+                </a>
+
+                <a href="https://github.com/Sandhiya138/job-portal-website" target="_blank" rel="noopener noreferrer" class="link-action subtle-link" aria-label="View Job Portal repository on GitHub">
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>GitHub Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         CERTIFICATES & ACCREDITATIONS SECTION
+         Unified Verifiable Credentials Hub:
+         - Technical Certifications: Novitech, IBM, AWS, NPTEL
+         - Industry Internships: Wings Technocrats, CodSoft, Infinity Loop
+         - Research Presentations: NCACI-26, MRIET 2026
+         =============================================================== -->
+    <section class="section cert-section" id="certificates">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 05 &bull; ACCREDITATIONS &amp; VERIFIED CREDENTIALS</span>
+          <h2 class="section-title">Certifications &amp; Credentials</h2>
+          <p class="section-subtitle">Official verified credentials spanning specialized technical domains, corporate internships, and scholarly conference presentations. Click any credential to zoom and view official documents.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Credential Category Filter Bar -->
+        <div class="cert-filter-bar reveal-item" role="tablist" aria-label="Filter credentials by type">
+          <button class="cert-tab-btn active" data-cert-filter="all" role="tab" aria-selected="true">All Credentials (9)</button>
+          <button class="cert-tab-btn" data-cert-filter="technical" role="tab" aria-selected="false">Technical Courses (4)</button>
+          <button class="cert-tab-btn" data-cert-filter="internship" role="tab" aria-selected="false">Internships (3)</button>
+          <button class="cert-tab-btn" data-cert-filter="research" role="tab" aria-selected="false">Research Papers (2)</button>
+        </div>
+
+        <div class="cert-grid">
+          
+          <!-- Certificate 1: UI/UX Design (Novitech) -->
+          <div class="cert-card reveal-item" data-cert-index="0" data-cert-type="technical" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Novitech UI/UX Design Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-novitech.png" alt="NoviTech R&amp;D UI/UX Design Certificate" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-cyan">NoviTech R&amp;D Private Limited</div>
+              <h3 class="cert-name">UI/UX Design</h3>
+              <p class="cert-meta">Completed 30 Days MasterClass in UI/UX Design (Nov 04 &ndash; Dec 17, 2025).</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-lime">&#10003; Certificate of Completion</span>
+                <span class="cert-id-tag">ID: NT_B15UIUXT169</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 2: Generative AI Fundamentals (IBM SkillsBuild) -->
+          <div class="cert-card reveal-item" data-cert-index="1" data-cert-type="technical" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View IBM SkillsBuild Generative AI Fundamentals Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-ibm.svg" alt="IBM SkillsBuild Certificate - Generative AI Fundamentals" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-lime">IBM SkillsBuild</div>
+              <h3 class="cert-name">Generative AI Fundamentals</h3>
+              <p class="cert-meta">Getting Started with Generative AI &bull; Foundation models &amp; applied AI.</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-cyan">&#10003; Verified Credential</span>
+                <span class="cert-id-tag">Credly: ug3CMm4y</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 3: Foundations of Prompt Engineering (AWS) -->
+          <div class="cert-card reveal-item" data-cert-index="2" data-cert-type="technical" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View AWS Foundations of Prompt Engineering Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-aws.svg" alt="AWS Training &amp; Certification - Foundations of Prompt Engineering" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-cyan">AWS Training &amp; Certification</div>
+              <h3 class="cert-name">Foundations of Prompt Engineering</h3>
+              <p class="cert-meta">Prompt engineering principles, context conditioning &amp; generative AI workflows.</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-lime">&#10003; Completion Certificate</span>
+                <span class="cert-id-tag">May 06, 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 4: Cloud Computing (NPTEL) -->
+          <div class="cert-card reveal-item" data-cert-index="3" data-cert-type="technical" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View NPTEL Cloud Computing Elite Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-nptel.svg" alt="NPTEL Elite Certificate - Cloud Computing 75%" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-lime">NPTEL &bull; IIT Kharagpur (MoE)</div>
+              <h3 class="cert-name">Cloud Computing</h3>
+              <p class="cert-meta">12-week intensive course (Jul–Oct 2026) covering virtualisation and cloud architectures.</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-cyan">&#10003; Elite Grade (75%)</span>
+                <span class="cert-id-tag">ROLL: NPTEL26CS150S585811031</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 5: Wings Technocrats (Internship) -->
+          <div class="cert-card reveal-item" data-cert-index="4" data-cert-type="internship" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Wings Technocrats ML Internship Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-internship-wings.svg" alt="Wings Technocrats Machine Learning Internship Certificate" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-cyan">Wings Technocrats</div>
+              <h3 class="cert-name">Machine Learning Intern</h3>
+              <p class="cert-meta">Industry internship in applied ML data preprocessing, feature engineering &amp; Scikit-learn (Jun 2026).</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-lime">&#10003; Verified Internship</span>
+                <span class="cert-id-tag">Corporate ID: WT-ML-2026</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 6: CodSoft (Internship) -->
+          <div class="cert-card reveal-item" data-cert-index="5" data-cert-type="internship" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View CodSoft Python Internship Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-internship-codsoft.svg" alt="CodSoft Python Programming Internship Certificate" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-lime">CodSoft</div>
+              <h3 class="cert-name">Python Programming Intern</h3>
+              <p class="cert-meta">Completed 5 modular Python software applications using OOP &amp; algorithmic logic (Jun&ndash;Jul 2025).</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-cyan">&#10003; Verified Internship</span>
+                <span class="cert-id-tag">Track: CS-PY-2025</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 7: Infinity Loop Solutions (Internship) -->
+          <div class="cert-card reveal-item" data-cert-index="6" data-cert-type="internship" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Infinity Loop Solutions Web Internship Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-internship-infinityloop.svg" alt="Infinity Loop Solutions Web Development Internship Certificate" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-cyan">Infinity Loop Solutions</div>
+              <h3 class="cert-name">Web Development Intern</h3>
+              <p class="cert-meta">Engineered responsive UI systems with HTML, CSS, JavaScript, and performance audits (Jun&ndash;Jul 2024).</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-lime">&#10003; Verified Internship</span>
+                <span class="cert-id-tag">Track: ILS-WEB-2024</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 8: NCACI-26 (Research Presentation) -->
+          <div class="cert-card reveal-item" data-cert-index="7" data-cert-type="research" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View NCACI-26 Research Presentation Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-ncaci-research.svg" alt="NCACI-26 Research Presentation Certificate" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-cyan">NCACI-26 National Conference</div>
+              <h3 class="cert-name">Adaptive Interfaces in HCI</h3>
+              <p class="cert-meta">Official certificate of presentation in National Conference on Advances in Computing &amp; Informatics (2026).</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-lime">&#10003; Paper Presented</span>
+                <span class="cert-id-tag">Track: HCI-026</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 9: MRIET 2026 (Research Presentation) -->
+          <div class="cert-card reveal-item" data-cert-index="8" data-cert-type="research" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View MRIET 2026 Research Presentation Certificate in lightbox">
+            <div class="cert-thumbnail-wrapper">
+              <img src="assets/images/cert-mriet-research.svg" alt="MRIET 2026 Research Presentation Certificate" class="cert-thumbnail" loading="lazy">
+              <div class="cert-hover-overlay">
+                <span class="zoom-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="11" y1="8" x2="11" y2="14"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  <span>Zoom Certificate</span>
+                </span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer text-lime">MRIET 2026 Proceedings</div>
+              <h3 class="cert-name">Neural Networks Predictive Analysis</h3>
+              <p class="cert-meta">Certificate of presentation for "Evaluation of Neural Networks for Predictive Data Analysis" (2026).</p>
+              <div class="cert-status-row">
+                <span class="cert-verified-tag text-cyan">&#10003; Paper Presented</span>
+                <span class="cert-id-tag">Track: NN-2026</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         RESEARCH PAPERS SECTION
+         1. "Adaptive Interfaces in HCI" (NCACI-26)
+         2. "Evaluation of Neural Networks for Predictive Data Analysis" (MRIET 2026)
+         =============================================================== -->
+    <section class="section research-section" id="research">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 06 &bull; SCHOLARLY CONTRIBUTIONS</span>
+          <h2 class="section-title">Research Papers</h2>
+          <p class="section-subtitle">Presented research contributions across Human-Computer Interaction and Neural Network predictive analysis with verifiable presentation certificates.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="research-grid">
+          
+          <!-- Research Paper 1: NCACI-26 -->
+          <article class="research-card reveal-item">
+            <div class="research-badge-row">
+              <span class="conf-badge-cyan">NCACI-26</span>
+              <span class="conf-type">National Conference</span>
+              <span class="conf-year">2026</span>
+            </div>
+
+            <h3 class="paper-title">
+              Adaptive Interfaces in HCI
+            </h3>
+
+            <div class="paper-meta">
+              <div class="meta-entry">
+                <strong class="entry-lbl text-cyan">Venue:</strong> National Conference on Advances in Computing and Informatics (NCACI-26)
+              </div>
+              <div class="meta-entry">
+                <strong class="entry-lbl text-lime">Author:</strong> Sandhiya Purusothaman
+              </div>
+              <div class="meta-entry">
+                <strong class="entry-lbl text-cyan">Status:</strong> Presented
+              </div>
+            </div>
+
+            <p class="paper-abstract">
+              <strong>Abstract Summary:</strong> Investigates the design, implementation, and evaluation of adaptive user interfaces in Human-Computer Interaction (HCI). Analyzes dynamic UI adaptation paradigms to improve usability and reduce cognitive friction for software users.
+            </p>
+
+            <div class="paper-topics">
+              <span class="topic-tag">Human-Computer Interaction</span>
+              <span class="topic-tag">Adaptive Interfaces</span>
+              <span class="topic-tag">UI/UX Systems</span>
+            </div>
+
+            <div class="paper-actions">
+              <button class="btn btn-sm btn-lime cert-modal-trigger" data-cert-key="research-ncaci" aria-label="View NCACI-26 Research Presentation Certificate">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"/>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                </svg>
+                <span>View Certificate</span>
+              </button>
+              <button class="btn btn-sm btn-outline paper-modal-btn" data-paper="ncaci" aria-label="Read synopsis of Adaptive Interfaces in HCI research paper">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                  <polyline points="10 9 9 9 8 9"/>
+                </svg>
+                <span>View Paper Synopsis</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Research Paper 2: MRIET 2026 -->
+          <article class="research-card reveal-item">
+            <div class="research-badge-row">
+              <span class="conf-badge-lime">MRIET 2026</span>
+              <span class="conf-type">Conference Proceedings</span>
+              <span class="conf-year">2026</span>
+            </div>
+
+            <h3 class="paper-title">
+              Evaluation of Neural Networks for Predictive Data Analysis
+            </h3>
+
+            <div class="paper-meta">
+              <div class="meta-entry">
+                <strong class="entry-lbl text-lime">Venue:</strong> Malla Reddy Institute of Engineering &amp; Technology Conference (MRIET 2026)
+              </div>
+              <div class="meta-entry">
+                <strong class="entry-lbl text-cyan">Author:</strong> Sandhiya Purusothaman
+              </div>
+              <div class="meta-entry">
+                <strong class="entry-lbl text-lime">Status:</strong> Presented
+              </div>
+            </div>
+
+            <p class="paper-abstract">
+              <strong>Abstract Summary:</strong> Presents an empirical evaluation of neural network architectures for predictive data analysis. Assesses model convergence, predictive accuracy, and feature engineering efficacy on structured datasets.
+            </p>
+
+            <div class="paper-topics">
+              <span class="topic-tag">Neural Networks</span>
+              <span class="topic-tag">Predictive Data Analysis</span>
+              <span class="topic-tag">Applied Machine Learning</span>
+            </div>
+
+            <div class="paper-actions">
+              <button class="btn btn-sm btn-lime cert-modal-trigger" data-cert-key="research-mriet" aria-label="View MRIET 2026 Research Presentation Certificate">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"/>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                </svg>
+                <span>View Certificate</span>
+              </button>
+              <button class="btn btn-sm btn-outline paper-modal-btn" data-paper="mriet" aria-label="Read synopsis of Evaluation of Neural Networks for Predictive Data Analysis research paper">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                  <polyline points="10 9 9 9 8 9"/>
+                </svg>
+                <span>View Paper Synopsis</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         NSS AND ACHIEVEMENTS SECTION
+         Strictly verified honors:
+         1. NSS Volunteer (led community environmental initiatives during a 7-day rural outreach camp)
+         2. Best Academic Excellence Award (clean record, no backlogs in UG)
+         3. Conference Presentations
+         =============================================================== -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 07 &bull; LEADERSHIP &amp; HONORS</span>
+          <h2 class="section-title">NSS &amp; Achievements</h2>
+          <p class="section-subtitle">Recognitions across community leadership, academic excellence, and conference presentations.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="impact-grid">
+          
+          <!-- NSS Feature Column -->
+          <div class="nss-card reveal-item">
+            <div class="impact-header">
+              <div class="impact-icon-box cyan-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <div>
+                <span class="nss-tag text-cyan">COMMUNITY LEADERSHIP</span>
+                <h3 class="impact-title">NSS Volunteer</h3>
+              </div>
+            </div>
+
+            <p class="impact-desc">
+              Led community environmental initiatives during a dedicated <strong>7-day rural outreach camp</strong> as an active NSS volunteer, driving civic awareness and collaborative grassroots initiatives.
+            </p>
+
+            <div class="nss-initiatives">
+              <div class="init-item">
+                <span class="init-icon text-cyan">&bull;</span>
+                <div>
+                  <strong>Rural Outreach Camp:</strong> Participated in a comprehensive 7-day residential camp serving rural communities through structured outreach programs.
+                </div>
+              </div>
+              <div class="init-item">
+                <span class="init-icon text-lime">&bull;</span>
+                <div>
+                  <strong>Environmental Initiatives:</strong> Spearheaded local environmental awareness and conservation initiatives with community stakeholders.
+                </div>
+              </div>
+            </div>
+
+            <div class="nss-footer">
+              <span class="nss-quote">&ldquo;Not Me But You &mdash; Dedicated to community leadership and collaborative service.&rdquo;</span>
+            </div>
+          </div>
+
+          <!-- Academic & Conference Achievements Column -->
+          <div class="achieve-column">
+            
+            <!-- Achievement Item 1: Best Academic Excellence Award -->
+            <div class="achieve-item-card reveal-item">
+              <div class="achieve-icon-box cyan-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"/>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                </svg>
+              </div>
+              <div class="achieve-content">
+                <span class="achieve-year text-cyan">UG Program &bull; Jairam Arts and Science College</span>
+                <h4 class="achieve-heading">Best Academic Excellence Award</h4>
+                <p class="achieve-text">Maintained an outstanding academic record with a clean sheet and no backlogs throughout the undergraduate degree program.</p>
+              </div>
+            </div>
+
+            <!-- Achievement Item 2: Conference Presentations -->
+            <div class="achieve-item-card reveal-item">
+              <div class="achieve-icon-box lime-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </div>
+              <div class="achieve-content">
+                <span class="achieve-year text-lime">NCACI-26 &amp; MRIET 2026</span>
+                <h4 class="achieve-heading">Two Conference Research Presentations</h4>
+                <p class="achieve-text">Presented &ldquo;Adaptive Interfaces in HCI&rdquo; at NCACI-26 and &ldquo;Evaluation of Neural Networks for Predictive Data Analysis&rdquo; at MRIET 2026.</p>
+              </div>
+            </div>
+
+            <!-- Achievement Item 3: NPTEL Elite Certification -->
+            <div class="achieve-item-card reveal-item">
+              <div class="achieve-icon-box cyan-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <div class="achieve-content">
+                <span class="achieve-year text-cyan">NPTEL &bull; IIT Kharagpur (Jul&ndash;Oct 2026)</span>
+                <h4 class="achieve-heading">Elite Grade in Cloud Computing (75%)</h4>
+                <p class="achieve-text">Scored 25/25 in online assignments and 49.5/75 in the proctored examination, earning Elite accreditation from the Ministry of Education.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         CONTACT SECTION
+         Direct channels: Email, LinkedIn, GitHub, Phone
+         Interactive validated contact form & copy-email shortcut
+         =============================================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        
+        <div class="section-header reveal-item">
+          <span class="section-badge">// 08 &bull; GET IN TOUCH</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">Interested in software developer roles, engineering internships, or technical collaborations? Feel free to reach out.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info Channels -->
+          <div class="contact-info-card reveal-item">
+            <h3 class="contact-subhead">Reach Out Directly</h3>
+            <p class="contact-intro">
+              I am targeting <strong>Software Developer</strong> and <strong>Full-Stack / Applied ML</strong> roles. Feel free to contact me via email, phone, or connect through LinkedIn.
+            </p>
+
+            <div class="contact-channel-list">
+              
+              <!-- Email Channel -->
+              <div class="channel-card">
+                <div class="channel-icon-box cyan-glow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-type text-cyan">EMAIL ADDRESS</span>
+                  <a href="mailto:sandhiyadavamani13@gmail.com" class="channel-link" id="email-text">sandhiyadavamani13@gmail.com</a>
+                </div>
+                <button class="btn btn-sm btn-outline copy-btn" id="copy-email-btn" aria-label="Copy email address to clipboard">
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span id="copy-label">Copy</span>
+                </button>
+              </div>
+
+              <!-- Phone Channel -->
+              <div class="channel-card">
+                <div class="channel-icon-box lime-glow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-type text-lime">PHONE</span>
+                  <a href="tel:+916383035794" class="channel-link">+91 63830 35794</a>
+                </div>
+              </div>
+
+              <!-- LinkedIn Channel -->
+              <a href="https://linkedin.com/in/sandhiya-purusothaman" target="_blank" rel="noopener noreferrer" class="channel-card linkable" aria-label="Visit Sandhiya's LinkedIn Profile">
+                <div class="channel-icon-box lime-glow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-type text-lime">LINKEDIN</span>
+                  <span class="channel-link">linkedin.com/in/sandhiya-purusothaman</span>
+                </div>
+                <span class="arrow-indicator text-lime">&rarr;</span>
+              </a>
+
+              <!-- GitHub Channel -->
+              <a href="https://github.com/Sandhiya138" target="_blank" rel="noopener noreferrer" class="channel-card linkable" aria-label="Visit Sandhiya's GitHub Profile">
+                <div class="channel-icon-box cyan-glow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-type text-cyan">GITHUB</span>
+                  <span class="channel-link">github.com/Sandhiya138</span>
+                </div>
+                <span class="arrow-indicator text-cyan">&rarr;</span>
+              </a>
+
+            </div>
+
+            <!-- Education / Candidate status card -->
+            <div class="availability-card">
+              <span class="avail-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Candidate Status:</strong> MCA Student (2025&ndash;2027) &bull; Knowledge Institute of Technology, Salem.
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-wrapper reveal-item">
+            <h3 class="contact-subhead">Send a Direct Message</h3>
+            
+            <form id="portfolio-contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="sender-name" class="form-label">Your Name <span class="required text-cyan">*</span></label>
+                <input type="text" id="sender-name" name="name" class="form-input" placeholder="e.g. Recruiter / Engineering Manager" required>
+                <span class="form-error-msg" id="name-error">Please enter your name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email" class="form-label">Your Email <span class="required text-cyan">*</span></label>
+                <input type="email" id="sender-email" name="email" class="form-input" placeholder="e.g. recruiter@company.com" required>
+                <span class="form-error-msg" id="email-error">Please provide a valid email address.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject" class="form-label">Subject / Purpose</label>
+                <input type="text" id="sender-subject" name="subject" class="form-input" placeholder="e.g. Software Developer Opportunity">
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message" class="form-label">Message <span class="required text-cyan">*</span></label>
+                <textarea id="sender-message" name="message" rows="5" class="form-input form-textarea" placeholder="Describe the role or project..." required></textarea>
+                <span class="form-error-msg" id="message-error">Please enter your message (at least 10 characters).</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+
+              <div class="form-status-banner" id="form-status" role="alert" aria-live="assertive"></div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =================================================================
+       FOOTER
+       ================================================================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-brand">
+          <span class="brand-bracket">&lt;</span>
+          <span class="brand-name">Sandhiya Purusothaman</span>
+          <span class="brand-bracket">/&gt;</span>
+        </a>
+        <p class="footer-tagline">Theme: Dark Neon &bull; MCA Student &amp; Aspiring Software Developer</p>
+      </div>
+
+      <div class="footer-center">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> Sandhiya Purusothaman &bull; Knowledge Institute of Technology, Salem. Built with HTML5, CSS3, Vanilla JS &amp; Three.js.
+        </p>
+      </div>
+
+      <div class="footer-back-to-top">
+        <a href="#hero" class="back-to-top-btn" aria-label="Back to top of page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+          </svg>
+          <span>Top</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =================================================================
+       MODAL 1: LIGHTBOX MODAL FOR CERTIFICATES
+       Accessible dialog with click-to-zoom, prev/next navigation, Esc close
+       ================================================================= -->
+  <div class="modal-backdrop" id="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="modal-card lightbox-card">
+      <button class="modal-close-btn" id="lightbox-close" aria-label="Close certificate lightbox">&times;</button>
+      
+      <div class="lightbox-img-wrapper">
+        <img src="" alt="" id="lightbox-image" class="lightbox-img">
+      </div>
+
+      <div class="lightbox-details">
+        <div class="lightbox-meta-row">
+          <span class="lightbox-badge" id="lightbox-issuer">Issuer</span>
+          <span class="lightbox-id" id="lightbox-id">Credential ID</span>
+        </div>
+        <h3 class="lightbox-title" id="lightbox-title">Certificate Title</h3>
+        <p class="lightbox-desc" id="lightbox-desc">Certificate description details.</p>
+        
+        <div class="lightbox-action-row" style="margin-bottom: 1.25rem;">
+          <a href="#" id="lightbox-pdf-link" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" aria-label="Open official PDF certificate document">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+            <span id="lightbox-pdf-text">View Official PDF Credential</span>
+          </a>
+        </div>
+        
+        <div class="lightbox-nav-buttons">
+          <button class="btn btn-sm btn-outline" id="lightbox-prev" aria-label="Previous certificate">&larr; Previous</button>
+          <span class="lightbox-counter" id="lightbox-counter">1 of 4</span>
+          <button class="btn btn-sm btn-outline" id="lightbox-next" aria-label="Next certificate">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       MODAL 2: INTERACTIVE DEMO PREVIEW MODAL
+       For Projects (Inventory Management System, Eco-Watt, Job Portal)
+       ================================================================= -->
+  <div class="modal-backdrop" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-title" aria-hidden="true">
+    <div class="modal-card demo-modal-card">
+      <button class="modal-close-btn" id="demo-close" aria-label="Close demo preview">&times;</button>
+      <div class="demo-modal-header">
+        <span class="demo-badge">LIVE INTERACTIVE WALKTHROUGH</span>
+        <h3 class="demo-title" id="demo-title">Project Interactive Preview</h3>
+      </div>
+      <div class="demo-modal-body" id="demo-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       MODAL 3: RESEARCH PAPER SYNOPSIS MODAL
+       For NCACI-26 and MRIET 2026
+       ================================================================= -->
+  <div class="modal-backdrop" id="paper-modal" role="dialog" aria-modal="true" aria-labelledby="paper-modal-title" aria-hidden="true">
+    <div class="modal-card paper-modal-card">
+      <button class="modal-close-btn" id="paper-close" aria-label="Close paper summary">&times;</button>
+      <div class="demo-modal-header">
+        <span class="demo-badge" id="paper-modal-badge">CONFERENCE PROCEEDINGS</span>
+        <h3 class="demo-title" id="paper-modal-title">Research Paper Synopsis</h3>
+      </div>
+      <div class="paper-modal-body" id="paper-modal-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Cyber Cursor Sparkle Trail Canvas -->
+  <canvas id="cursor-sparkle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Main JavaScript Engine (Includes Avatar interaction, Three.js 3D scene & Cyber Sparkle Trail) -->
+  <script src="js/main.js"></script>
+</body>
+</html>

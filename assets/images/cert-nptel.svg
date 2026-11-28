@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="100%" height="100%">
+  <defs>
+    <linearGradient id="certNptelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1018"/>
+      <stop offset="100%" stop-color="#07090f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="url(#certNptelBg)" rx="8"/>
+  <rect x="20" y="20" width="760" height="520" fill="none" stroke="#162030" stroke-width="2" rx="4"/>
+  <rect x="28" y="28" width="744" height="504" fill="none" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1" rx="2"/>
+
+  <!-- Ornaments -->
+  <path d="M 36 60 L 36 36 L 60 36" fill="none" stroke="#00f0ff" stroke-width="2"/>
+  <path d="M 764 60 L 764 36 L 740 36" fill="none" stroke="#00f0ff" stroke-width="2"/>
+  <path d="M 36 500 L 36 524 L 60 524" fill="none" stroke="#00f0ff" stroke-width="2"/>
+  <path d="M 764 500 L 764 524 L 740 524" fill="none" stroke="#00f0ff" stroke-width="2"/>
+
+  <!-- Top Badge: ELITE -->
+  <g transform="translate(400, 48)" text-anchor="middle">
+    <rect x="-45" y="-12" width="90" height="24" rx="4" fill="#b6ff3b"/>
+    <text x="0" y="5" fill="#07090f" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="12" letter-spacing="2">ELITE</text>
+  </g>
+
+  <!-- NPTEL Header -->
+  <g transform="translate(400, 95)" text-anchor="middle">
+    <text x="0" y="20" fill="#00f0ff" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="22" letter-spacing="3">NPTEL ONLINE CERTIFICATION</text>
+    <text x="0" y="40" fill="#5c728a" font-family="'Inter', sans-serif" font-size="12">Funded by the MoE, Govt. of India &bull; IIT Kharagpur</text>
+  </g>
+
+  <!-- Body -->
+  <g transform="translate(400, 215)" text-anchor="middle">
+    <text x="0" y="0" fill="#8ba0b5" font-family="'Inter', sans-serif" font-size="13">This certificate is awarded to</text>
+    
+    <text x="0" y="44" fill="#f1f5f9" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="30">Sandhiya P</text>
+    <line x1="-160" y1="60" x2="160" y2="60" stroke="#00f0ff" stroke-width="2"/>
+
+    <text x="0" y="92" fill="#8ba0b5" font-family="'Inter', sans-serif" font-size="13">for successfully completing the 12-week course</text>
+    
+    <text x="0" y="128" fill="#b6ff3b" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="24" letter-spacing="2">CLOUD COMPUTING</text>
+    
+    <text x="0" y="158" fill="#00f0ff" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="16">Consolidated Score: 75% (Elite)</text>
+    <text x="0" y="180" fill="#5c728a" font-family="'Inter', sans-serif" font-size="12">Online Assignments: 25/25 &bull; Proctored Exam: 49.5/75 &bull; Jul–Oct 2026</text>
+  </g>
+
+  <!-- Bottom Seals -->
+  <g transform="translate(140, 450)" text-anchor="middle">
+    <path d="M -40 0 Q 0 -10 40 0" fill="none" stroke="#5c728a" stroke-width="1.5"/>
+    <line x1="-60" y1="12" x2="60" y2="12" stroke="#162030" stroke-width="1"/>
+    <text x="0" y="28" fill="#f1f5f9" font-family="'Inter', sans-serif" font-size="11" font-weight="600">Prof. Haimanti Banerji</text>
+    <text x="0" y="42" fill="#5c728a" font-family="'Space Grotesk', sans-serif" font-size="10">Coordinator, NPTEL IIT Kharagpur</text>
+  </g>
+
+  <g transform="translate(400, 450)" text-anchor="middle">
+    <circle cx="0" cy="0" r="30" fill="#09141f" stroke="#b6ff3b" stroke-width="2"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#b6ff3b" stroke-dasharray="2,2" stroke-width="1"/>
+    <text x="0" y="-4" fill="#b6ff3b" font-family="sans-serif" font-weight="bold" font-size="16">✓</text>
+    <text x="0" y="10" fill="#00f0ff" font-family="'Space Grotesk', monospace" font-size="7" font-weight="bold">ELITE</text>
+    <text x="0" y="44" fill="#5c728a" font-family="'Space Grotesk', monospace" font-size="9">ROLL: NPTEL26CS150S585811031</text>
+  </g>
+
+  <g transform="translate(660, 450)" text-anchor="middle">
+    <text x="0" y="10" fill="#f1f5f9" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="600">Ministry of Education</text>
+    <line x1="-60" y1="12" x2="60" y2="12" stroke="#162030" stroke-width="1"/>
+    <text x="0" y="28" fill="#00f0ff" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="600">Govt. of India &bull; SWAYAM</text>
+    <text x="0" y="42" fill="#5c728a" font-family="'Space Grotesk', sans-serif" font-size="10">Credits Recommended: 4</text>
+  </g>
+</svg>

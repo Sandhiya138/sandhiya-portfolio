@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="50%" stop-color="#0d141e"/>
+      <stop offset="100%" stop-color="#07090f"/>
+    </linearGradient>
+    <linearGradient id="borderGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b6ff3b"/>
+      <stop offset="50%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#b6ff3b"/>
+    </linearGradient>
+    <filter id="glowLime" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="560" fill="url(#bg2)"/>
+  
+  <!-- Outer Cyber Border -->
+  <rect x="24" y="24" width="752" height="512" rx="12" fill="none" stroke="url(#borderGrad2)" stroke-width="2" opacity="0.85"/>
+  <rect x="36" y="36" width="728" height="488" rx="8" fill="none" stroke="#172233" stroke-width="1"/>
+
+  <!-- Corner Accents -->
+  <path d="M 24 60 L 24 24 L 60 24" fill="none" stroke="#b6ff3b" stroke-width="4"/>
+  <path d="M 776 60 L 776 24 L 740 24" fill="none" stroke="#b6ff3b" stroke-width="4"/>
+  <path d="M 24 500 L 24 536 L 60 536" fill="none" stroke="#00f0ff" stroke-width="4"/>
+  <path d="M 776 500 L 776 536 L 740 536" fill="none" stroke="#00f0ff" stroke-width="4"/>
+
+  <!-- Header Badge -->
+  <rect x="230" y="58" width="340" height="34" rx="17" fill="#0d1f18" stroke="#b6ff3b" stroke-width="1"/>
+  <text x="400" y="80" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#b6ff3b" letter-spacing="2.5" text-anchor="middle">INTERNATIONAL / NATIONAL PROCEEDINGS</text>
+
+  <!-- Conference Title -->
+  <text x="400" y="132" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">MRIET 2026</text>
+  <text x="400" y="156" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#8ba0b5" text-anchor="middle">Malla Reddy Institute of Engineering &amp; Technology</text>
+
+  <!-- Award Seal / Type -->
+  <text x="400" y="210" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="600" fill="#00f0ff" text-anchor="middle" letter-spacing="3">CERTIFICATE OF SCIENTIFIC PRESENTATION</text>
+  <line x1="260" y1="225" x2="540" y2="225" stroke="#00f0ff" stroke-width="1.5" opacity="0.6"/>
+
+  <text x="400" y="260" font-family="'Inter', sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">This document certifies the presentation of scientific research by</text>
+  
+  <!-- Candidate Name -->
+  <text x="400" y="306" font-family="'Space Grotesk', sans-serif" font-size="30" font-weight="800" fill="#b6ff3b" text-anchor="middle" filter="url(#glowLime)">Sandhiya Purusothaman</text>
+  <text x="400" y="334" font-family="'Inter', sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">Knowledge Institute of Technology, Salem</text>
+
+  <text x="400" y="372" font-family="'Inter', sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">for the technical paper</text>
+
+  <!-- Paper Title -->
+  <rect x="80" y="392" width="640" height="42" rx="6" fill="#0a161f" stroke="#1e293b" stroke-width="1"/>
+  <text x="400" y="418" font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">"Evaluation of Neural Networks for Predictive Data Analysis"</text>
+
+  <text x="400" y="460" font-family="'Inter', sans-serif" font-size="12.5" fill="#64748b" text-anchor="middle">presented at the conference sessions of MRIET 2026.</text>
+
+  <!-- Footer Info -->
+  <line x1="80" y1="488" x2="720" y2="488" stroke="#1e293b" stroke-width="1"/>
+  <text x="100" y="512" font-family="'Space Grotesk', monospace" font-size="11" fill="#b6ff3b">STATUS: PRESENTED &amp; PEER-REVIEWED</text>
+  <text x="700" y="512" font-family="'Space Grotesk', monospace" font-size="11" fill="#00f0ff" text-anchor="end">CONFERENCE YEAR: 2026</text>
+</svg>
