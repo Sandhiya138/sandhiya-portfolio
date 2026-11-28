@@ -1065,84 +1065,102 @@ document.addEventListener('DOMContentLoaded', () => {
   // ============================================================================
   const certData = [
     {
-      title: "UI/UX Design",
+      title: "UI/UX Design MasterClass",
       issuer: "NoviTech R&D Private Limited",
       id: "ID: NT_B15UIUXT169",
-      image: "assets/images/cert-novitech.png",
+      logo: "assets/images/logos/logo-novitech.svg",
+      mediaType: "image",
+      mediaUrl: "assets/images/cert-novitech.png",
       pdfUrl: "assets/images/cert-novitech.png",
-      pdfText: "View Novitech Certificate Image",
+      pdfText: "Open High-Res Certificate (PNG)",
       desc: "Successfully completed the 30 Days MasterClass in UI/UX Design from November 04th to December 17th 2025 conducted by NoviTech R&D Private Limited."
     },
     {
       title: "Generative AI Fundamentals",
       issuer: "IBM SkillsBuild",
       id: "Credly: ug3CMm4y • 29 MAR 2026",
-      image: "assets/images/cert-ibm.svg",
+      logo: "assets/images/logos/logo-ibm.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-ibm.pdf",
       pdfUrl: "assets/docs/cert-ibm.pdf",
-      pdfText: "View Official IBM PDF Certificate",
+      pdfText: "Open Official IBM Certificate (PDF)",
       desc: "Getting Started with Generative AI • Foundation models, LLM architectures, prompt conditioning, and ethical artificial intelligence."
     },
     {
       title: "Foundations of Prompt Engineering",
       issuer: "AWS Training & Certification",
       id: "Completed: May 06, 2026",
-      image: "assets/images/cert-aws.svg",
+      logo: "assets/images/logos/logo-aws.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-aws.pdf",
       pdfUrl: "assets/docs/cert-aws.pdf",
-      pdfText: "View Official AWS PDF Certificate",
+      pdfText: "Open Official AWS Certificate (PDF)",
       desc: "AWS completion certificate awarded to Sandhiya Purusothaman for mastering prompt design principles, context conditioning, and Generative AI interactions."
     },
     {
-      title: "Cloud Computing",
+      title: "Cloud Computing (Elite 75%)",
       issuer: "NPTEL • IIT Kharagpur (Funded by MoE, Govt. of India)",
       id: "Score: 75% (Elite) • Roll: NPTEL26CS150S585811031",
-      image: "assets/images/cert-nptel.svg",
+      logo: "assets/images/logos/logo-nptel.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-nptel.pdf",
       pdfUrl: "assets/docs/cert-nptel.pdf",
-      pdfText: "View Official NPTEL PDF Certificate",
+      pdfText: "Open Official NPTEL Elite Certificate (PDF)",
       desc: "Elite Grade (75% consolidated score) in the 12-week national examination in Cloud Computing (Jul–Oct 2026) covering virtualisation, cloud architectures, and distributed systems."
     },
     {
       title: "Machine Learning Intern",
       issuer: "Wings Technocrats",
       id: "Corporate ID: WT-ML-2026 • Jun 2026",
-      image: "assets/images/cert-internship-wings.svg",
+      logo: "assets/images/logos/logo-wings.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-internship-wings.pdf",
       pdfUrl: "assets/docs/cert-internship-wings.pdf",
-      pdfText: "View Wings Technocrats Official Certificate",
+      pdfText: "Open Wings Technocrats Certificate (PDF)",
       desc: "Industry internship certificate verifying data preprocessing, feature engineering, and predictive model training using Python, Pandas, NumPy, and Scikit-learn."
     },
     {
       title: "Python Programming Intern",
       issuer: "CodSoft",
       id: "Track: CS-PY-2025 • Jun–Jul 2025",
-      image: "assets/images/cert-internship-codsoft.svg",
+      logo: "assets/images/logos/logo-codsoft.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-internship-codsoft.pdf",
       pdfUrl: "assets/docs/cert-internship-codsoft.pdf",
-      pdfText: "View CodSoft Official Certificate",
+      pdfText: "Open CodSoft Certificate (PDF)",
       desc: "Completed 5 modular Python software applications (Calculator, To-Do List, Password Generator, Rock-Paper-Scissors, Contact Book) with OOP & file handling."
     },
     {
       title: "Web Development Intern",
       issuer: "Infinity Loop Solutions",
       id: "Track: ILS-WEB-2024 • Jun–Jul 2024",
-      image: "assets/images/cert-internship-infinityloop.svg",
+      logo: "assets/images/logos/logo-infinityloop.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-internship-infinityloop.pdf",
       pdfUrl: "assets/docs/cert-internship-infinityloop.pdf",
-      pdfText: "View Infinity Loop Solutions Official Certificate",
+      pdfText: "Open Infinity Loop Solutions Certificate (PDF)",
       desc: "Engineered responsive web user interfaces with HTML, CSS, JavaScript; optimized load speed and cross-browser consistency."
     },
     {
       title: "Adaptive Interfaces in HCI",
       issuer: "NCACI-26 National Conference",
       id: "Presentation Credential • 2026",
-      image: "assets/images/cert-ncaci-research.svg",
+      logo: "assets/images/logos/logo-ncaci.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-ncaci-research.pdf",
       pdfUrl: "assets/docs/cert-ncaci-research.pdf",
-      pdfText: "View Official NCACI-26 Presentation Certificate",
+      pdfText: "Open NCACI-26 Presentation Certificate (PDF)",
       desc: "Official Certificate of Presentation for research on adaptive user interfaces in Human-Computer Interaction (HCI) at NCACI-26."
     },
     {
       title: "Neural Networks for Predictive Data Analysis",
       issuer: "MRIET 2026 Conference Proceedings",
       id: "Scientific Presentation • 2026",
-      image: "assets/images/cert-mriet-research.svg",
+      logo: "assets/images/logos/logo-mriet.svg",
+      mediaType: "pdf",
+      mediaUrl: "assets/docs/cert-mriet-research.pdf",
       pdfUrl: "assets/docs/cert-mriet-research.pdf",
-      pdfText: "View Official MRIET Presentation Certificate",
+      pdfText: "Open MRIET Presentation Certificate (PDF)",
       desc: "Certificate of Presentation for research evaluating neural network architectures on structured datasets at MRIET 2026."
     }
   ];
@@ -1150,6 +1168,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const certCards = document.querySelectorAll('.cert-card');
   const certLightbox = document.getElementById('cert-lightbox');
   const lightboxImg = document.getElementById('lightbox-image');
+  const lightboxPdfFrame = document.getElementById('lightbox-pdf-frame');
   const lightboxTitle = document.getElementById('lightbox-title');
   const lightboxIssuer = document.getElementById('lightbox-issuer');
   const lightboxId = document.getElementById('lightbox-id');
@@ -1179,20 +1198,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function updateLightboxContent() {
     const cert = certData[activeCertIndex];
-    lightboxImg.src = cert.image;
-    lightboxImg.alt = `${cert.title} - ${cert.issuer}`;
     lightboxTitle.textContent = cert.title;
     lightboxIssuer.textContent = cert.issuer;
     lightboxId.textContent = cert.id;
     lightboxDesc.textContent = cert.desc;
     lightboxCounter.textContent = `${activeCertIndex + 1} of ${certData.length}`;
 
+    const isPdf = cert.mediaType === 'pdf' || (cert.mediaUrl && cert.mediaUrl.toLowerCase().endsWith('.pdf'));
+
+    if (isPdf && lightboxPdfFrame) {
+      if (lightboxImg) {
+        lightboxImg.style.display = 'none';
+        lightboxImg.src = '';
+      }
+      lightboxPdfFrame.style.display = 'block';
+      lightboxPdfFrame.src = cert.mediaUrl;
+    } else if (lightboxImg) {
+      if (lightboxPdfFrame) {
+        lightboxPdfFrame.style.display = 'none';
+        lightboxPdfFrame.src = '';
+      }
+      lightboxImg.style.display = 'block';
+      lightboxImg.src = cert.mediaUrl || cert.image;
+      lightboxImg.alt = `${cert.title} - ${cert.issuer}`;
+    }
+
     if (lightboxPdfLink) {
       if (cert.pdfUrl) {
         lightboxPdfLink.href = cert.pdfUrl;
         lightboxPdfLink.style.display = 'inline-flex';
         if (lightboxPdfText) {
-          lightboxPdfText.textContent = cert.pdfText || "View Official Document";
+          lightboxPdfText.textContent = cert.pdfText || (isPdf ? "Open Official PDF" : "Open Certificate");
         }
       } else {
         lightboxPdfLink.style.display = 'none';
@@ -1204,6 +1240,9 @@ document.addEventListener('DOMContentLoaded', () => {
     certLightbox.classList.remove('open');
     certLightbox.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (lightboxPdfFrame) {
+      lightboxPdfFrame.src = '';
+    }
     if (lastFocusedElement) {
       lastFocusedElement.focus();
     }

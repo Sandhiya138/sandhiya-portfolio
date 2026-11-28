@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <linearGradient id="ibmBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f62fe"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="120" rx="12" fill="rgba(13, 18, 28, 0.85)" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- IBM 8-bar Logo Concept -->
+  <g transform="translate(28, 30)">
+    <!-- Letter I -->
+    <rect x="0" y="0" width="16" height="5" fill="#00f0ff"/>
+    <rect x="0" y="9" width="16" height="5" fill="#00f0ff"/>
+    <rect x="0" y="18" width="16" height="5" fill="#00f0ff"/>
+    <rect x="0" y="27" width="16" height="5" fill="#00f0ff"/>
+    <rect x="0" y="36" width="16" height="5" fill="#00f0ff"/>
+    <rect x="0" y="45" width="16" height="5" fill="#00f0ff"/>
+    <rect x="0" y="54" width="16" height="5" fill="#00f0ff"/>
+    
+    <!-- Letter B -->
+    <g transform="translate(22, 0)">
+      <rect x="0" y="0" width="28" height="5" fill="#00f0ff"/>
+      <rect x="0" y="9" width="30" height="5" fill="#00f0ff"/>
+      <rect x="0" y="18" width="22" height="5" fill="#00f0ff"/>
+      <rect x="0" y="27" width="28" height="5" fill="#00f0ff"/>
+      <rect x="0" y="36" width="22" height="5" fill="#00f0ff"/>
+      <rect x="0" y="45" width="30" height="5" fill="#00f0ff"/>
+      <rect x="0" y="54" width="28" height="5" fill="#00f0ff"/>
+    </g>
+
+    <!-- Letter M -->
+    <g transform="translate(58, 0)">
+      <rect x="0" y="0" width="34" height="5" fill="#00f0ff"/>
+      <rect x="0" y="9" width="34" height="5" fill="#00f0ff"/>
+      <rect x="0" y="18" width="10" height="5" fill="#00f0ff"/><rect x="24" y="18" width="10" height="5" fill="#00f0ff"/>
+      <rect x="0" y="27" width="10" height="5" fill="#00f0ff"/><rect x="24" y="27" width="10" height="5" fill="#00f0ff"/>
+      <rect x="0" y="36" width="10" height="5" fill="#00f0ff"/><rect x="24" y="36" width="10" height="5" fill="#00f0ff"/>
+      <rect x="0" y="45" width="10" height="5" fill="#00f0ff"/><rect x="24" y="45" width="10" height="5" fill="#00f0ff"/>
+      <rect x="0" y="54" width="10" height="5" fill="#00f0ff"/><rect x="24" y="54" width="10" height="5" fill="#00f0ff"/>
+    </g>
+  </g>
+  <!-- Brand Text -->
+  <g transform="translate(136, 48)">
+    <text x="0" y="0" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="20" font-weight="700" fill="#ffffff">SkillsBuild</text>
+    <text x="0" y="20" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#8ba0b5" letter-spacing="1.5">CREDLY VERIFIED</text>
+    <text x="0" y="38" font-family="'Space Grotesk', monospace" font-size="9.5" fill="#00f0ff" letter-spacing="1">GENERATIVE AI</text>
+  </g>
+</svg>

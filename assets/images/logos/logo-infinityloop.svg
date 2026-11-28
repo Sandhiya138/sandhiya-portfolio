@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <linearGradient id="infGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#b6ff3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="120" rx="12" fill="rgba(13, 18, 28, 0.85)" stroke="#1e293b" stroke-width="1.5"/>
+  <g transform="translate(32, 34)">
+    <path d="M 12 26 C 12 12, 28 12, 36 26 C 44 40, 60 40, 60 26 C 60 12, 44 12, 36 26 C 28 40, 12 40, 12 26 Z" fill="none" stroke="url(#infGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(116, 44)">
+    <text x="0" y="0" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="17" font-weight="800" fill="#ffffff">INFINITY LOOP</text>
+    <text x="0" y="18" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#00f0ff" letter-spacing="1.5">SOLUTIONS</text>
+    <text x="0" y="36" font-family="'Space Grotesk', monospace" font-size="9" fill="#b6ff3b" letter-spacing="1">WEB DEV INTERNSHIP</text>
+  </g>
+</svg>

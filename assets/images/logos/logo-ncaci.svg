@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <linearGradient id="ncaciGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="120" rx="12" fill="rgba(13, 18, 28, 0.85)" stroke="#1e293b" stroke-width="1.5"/>
+  <g transform="translate(32, 26)">
+    <circle cx="36" cy="34" r="30" fill="#0b1726" stroke="url(#ncaciGrad)" stroke-width="2.5"/>
+    <path d="M 22 44 L 36 20 L 50 44 Z" fill="none" stroke="#00f0ff" stroke-width="2"/>
+    <circle cx="36" cy="33" r="4" fill="#b6ff3b"/>
+  </g>
+  <g transform="translate(118, 44)">
+    <text x="0" y="0" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#ffffff" letter-spacing="1">NCACI-26</text>
+    <text x="0" y="18" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#8ba0b5" letter-spacing="1">NATIONAL CONFERENCE</text>
+    <text x="0" y="36" font-family="'Space Grotesk', monospace" font-size="9" fill="#00f0ff" letter-spacing="0.5">HCI RESEARCH PRESENTATION</text>
+  </g>
+</svg>

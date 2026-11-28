@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <linearGradient id="nptelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b6ff3b"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="120" rx="12" fill="rgba(13, 18, 28, 0.85)" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- NPTEL / IIT Crest Graphic -->
+  <g transform="translate(32, 24)">
+    <circle cx="36" cy="36" r="32" fill="#0b1726" stroke="url(#nptelGrad)" stroke-width="2.5"/>
+    <!-- Gear / Academy Motif -->
+    <circle cx="36" cy="36" r="16" fill="none" stroke="#b6ff3b" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="36" y="41" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="900" fill="#00f0ff" text-anchor="middle">IIT</text>
+  </g>
+  <!-- Text -->
+  <g transform="translate(120, 44)">
+    <text x="0" y="0" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="22" font-weight="800" fill="#b6ff3b" letter-spacing="1.5">NPTEL</text>
+    <text x="0" y="20" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#ffffff">IIT KHARAGPUR &bull; MoE</text>
+    <text x="0" y="38" font-family="'Space Grotesk', monospace" font-size="9.5" fill="#00f0ff" letter-spacing="1">ELITE GRADE (75%)</text>
+  </g>
+</svg>
