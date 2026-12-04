@@ -784,7 +784,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const typingPhrases = [
     "Learning. Building. Evolving.",
     "Algorithmic Logic to Scalable Web Systems.",
-    "MCA Student & Software Developer."
+    "MCA Student & Fullstack Developer."
   ];
 
   let phraseIndex = 0;
