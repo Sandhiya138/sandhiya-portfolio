@@ -35,7 +35,7 @@
 
   <!-- Conference Title -->
   <text x="400" y="132" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">MRIET 2026</text>
-  <text x="400" y="156" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#8ba0b5" text-anchor="middle">Malla Reddy Institute of Engineering &amp; Technology</text>
+  <text x="400" y="156" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#8ba0b5" text-anchor="middle">Knowledge Institute of Technology, Salem (Apr 10, 2026)</text>
 
   <!-- Award Seal / Type -->
   <text x="400" y="210" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="600" fill="#00f0ff" text-anchor="middle" letter-spacing="3">CERTIFICATE OF SCIENTIFIC PRESENTATION</text>

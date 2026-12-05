@@ -1111,57 +1111,57 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: "Machine Learning Intern",
       issuer: "Wings Technocrats",
-      id: "Corporate ID: WT-ML-2026 • Jun 2026",
+      id: "Jun 2026",
       logo: "assets/images/logos/logo-wings.svg",
       mediaType: "pdf",
       mediaUrl: "assets/docs/cert-internship-wings.pdf",
       pdfUrl: "assets/docs/cert-internship-wings.pdf",
       pdfText: "Open Wings Technocrats Certificate (PDF)",
-      desc: "Industry internship certificate verifying data preprocessing, feature engineering, and predictive model training using Python, Pandas, NumPy, and Scikit-learn."
+      desc: "Applied data preprocessing, feature engineering, and model building using Python, Pandas, NumPy, and Scikit-learn."
     },
     {
       title: "Python Programming Intern",
       issuer: "CodSoft",
-      id: "Track: CS-PY-2025 • Jun–Jul 2025",
+      id: "C.ID: 489c3f8 • 05 Jul – 05 Aug 2025",
       logo: "assets/images/logos/logo-codsoft.svg",
       mediaType: "pdf",
       mediaUrl: "assets/docs/cert-internship-codsoft.pdf",
       pdfUrl: "assets/docs/cert-internship-codsoft.pdf",
       pdfText: "Open CodSoft Certificate (PDF)",
-      desc: "Completed 5 modular Python software applications (Calculator, To-Do List, Password Generator, Rock-Paper-Scissors, Contact Book) with OOP & file handling."
+      desc: "Completed 5 Python applications (Calculator, To-Do List, Password Generator, Rock-Paper-Scissors, Contact Book) using OOP, file handling, and modular design."
     },
     {
       title: "Web Development Intern",
       issuer: "Infinity Loop Solutions",
-      id: "Track: ILS-WEB-2024 • Jun–Jul 2024",
+      id: "Jun – Jul 2024",
       logo: "assets/images/logos/logo-infinityloop.svg",
       mediaType: "pdf",
       mediaUrl: "assets/docs/cert-internship-infinityloop.pdf",
       pdfUrl: "assets/docs/cert-internship-infinityloop.pdf",
       pdfText: "Open Infinity Loop Solutions Certificate (PDF)",
-      desc: "Engineered responsive web user interfaces with HTML, CSS, JavaScript; optimized load speed and cross-browser consistency."
+      desc: "Built responsive web pages with HTML, CSS, and JavaScript; improved cross-browser compatibility and refactored front-end code for better load performance."
     },
     {
       title: "Adaptive Interfaces in HCI",
-      issuer: "NCACI-26 National Conference",
-      id: "Presentation Credential • 2026",
+      issuer: "2nd National Conference (NCACI-26) • VMKVASC Salem",
+      id: "ID: NC26-OP-24 • 28–29 Jan 2026",
       logo: "assets/images/logos/logo-ncaci.svg",
       mediaType: "pdf",
       mediaUrl: "assets/docs/cert-ncaci-research.pdf",
       pdfUrl: "assets/docs/cert-ncaci-research.pdf",
       pdfText: "Open NCACI-26 Presentation Certificate (PDF)",
-      desc: "Official Certificate of Presentation for research on adaptive user interfaces in Human-Computer Interaction (HCI) at NCACI-26."
+      desc: "Certificate of Presentation for 'Adaptive Interfaces Human Computer Interaction (HCI) Design for Personalized User Experiences' at NCACI-26, Vinayaka Mission's Kirupananda Variyar Arts and Science College, Salem."
     },
     {
-      title: "Neural Networks for Predictive Data Analysis",
-      issuer: "MRIET 2026 Conference Proceedings",
-      id: "Scientific Presentation • 2026",
+      title: "Evaluation of Neural Networks for Predictive Data Analysis",
+      issuer: "3rd National Conference (MRIET-2026) • KIOT Salem",
+      id: "Presented: 10 Apr 2026",
       logo: "assets/images/logos/logo-mriet.svg",
       mediaType: "pdf",
       mediaUrl: "assets/docs/cert-mriet-research.pdf",
       pdfUrl: "assets/docs/cert-mriet-research.pdf",
-      pdfText: "Open MRIET Presentation Certificate (PDF)",
-      desc: "Certificate of Presentation for research evaluating neural network architectures on structured datasets at MRIET 2026."
+      pdfText: "Open MRIET-2026 Presentation Certificate (PDF)",
+      desc: "Certificate of Participation / Presentation for 'An Evaluation of Neural Network Models for Predictive Data Analysis' at MRIET-2026, Knowledge Institute of Technology, Salem."
     }
   ];
 
@@ -1359,8 +1359,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <div style="background:#07090f; border:1px solid #172233; border-radius:8px; padding:1.25rem; margin:1.25rem 0;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
             <div>
-              <strong style="color:#f1f5f9; font-size:1.05rem;">Product: ESP32 IoT Microcontroller Board</strong>
-              <div style="font-family:var(--font-mono); font-size:0.75rem; color:#536980;">SKU-48192 &bull; Unit Price: ₹650</div>
+              <strong style="color:#f1f5f9; font-size:1.05rem;">Sample Item: Wireless Barcode Scanner</strong>
+              <div style="font-family:var(--font-mono); font-size:0.75rem; color:#536980;">SKU-1042 &bull; Sample Price: ₹650</div>
             </div>
             <div id="demo-inv-badge" style="padding:0.25rem 0.65rem; border-radius:4px; font-size:0.75rem; font-weight:700; background:rgba(182,255,59,0.12); color:#b6ff3b; border:1px solid rgba(182,255,59,0.3);">
               ● Low Stock Warning (Threshold: 20 units)
@@ -1469,21 +1469,21 @@ document.addEventListener('DOMContentLoaded', () => {
     ecowatt: {
       title: "Eco-Watt - Smart Energy Monitor & Solar Advisor",
       render: () => `
-        <p>Interactive telemetry simulation demonstrating real-time wattage calculations and solar energy guidance in <strong>Eco-Watt</strong> (Hackathon Project CCL 2.0, Sept 2026, SDG 7).</p>
+        <p>Interactive UI preview demonstrating energy consumption tracking and solar energy advice in <strong>Eco-Watt</strong> (Hackathon Project CCL 2.0, Sept 2026, UN SDG 7).</p>
         
         <div style="background:#07090f; border:1px solid #172233; border-radius:8px; padding:1.25rem; margin:1.25rem 0;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
-            <strong style="color:#00f0ff; font-size:1.05rem;">Live Smart Energy Telemetry Stream</strong>
-            <span style="font-family:var(--font-mono); font-size:0.75rem; color:#b6ff3b;">● Hackathon CCL 2.0 • SDG 7</span>
+            <strong style="color:#00f0ff; font-size:1.05rem;">Smart Energy &amp; Solar Advisor Preview</strong>
+            <span style="font-family:var(--font-mono); font-size:0.75rem; color:#b6ff3b;">● Hackathon CCL 2.0 • UN SDG 7</span>
           </div>
 
           <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap:1rem; margin-bottom:1.25rem;">
             <div style="background:#0d121c; padding:0.75rem; border-radius:6px; border:1px solid #172233;">
-              <span style="font-size:0.75rem; color:#536980; display:block;">Active Load</span>
+              <span style="font-size:0.75rem; color:#536980; display:block;">Sample Active Load</span>
               <span id="demo-eco-watts" style="font-family:var(--font-heading); font-size:1.5rem; font-weight:700; color:#00f0ff;">1,480 W</span>
             </div>
             <div style="background:#0d121c; padding:0.75rem; border-radius:6px; border:1px solid #172233;">
-              <span style="font-size:0.75rem; color:#536980; display:block;">Hourly Run Cost</span>
+              <span style="font-size:0.75rem; color:#536980; display:block;">Est. Run Cost</span>
               <span id="demo-eco-cost" style="font-family:var(--font-heading); font-size:1.5rem; font-weight:700; color:#f1f5f9;">₹11.84/hr</span>
             </div>
             <div style="background:#0d121c; padding:0.75rem; border-radius:6px; border:1px solid #172233;">
@@ -1492,23 +1492,23 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           </div>
 
-          <p style="font-size:0.8125rem; color:#8ba0b5; margin-bottom:0.75rem;">Toggle circuits to view live telemetry responses:</p>
+          <p style="font-size:0.8125rem; color:#8ba0b5; margin-bottom:0.75rem;">Toggle sample household loads to view solar advice:</p>
           <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1rem;">
-            <button id="btn-toggle-hvac" class="btn btn-sm btn-outline" style="border-color:#00f0ff; color:#00f0ff;">HVAC Unit (900W): ON</button>
-            <button id="btn-toggle-server" class="btn btn-sm btn-outline" style="border-color:#00f0ff; color:#00f0ff;">Compute Server (450W): ON</button>
-            <button id="btn-toggle-lights" class="btn btn-sm btn-outline" style="border-color:#00f0ff; color:#00f0ff;">Lighting Array (130W): ON</button>
+            <button id="btn-toggle-hvac" class="btn btn-sm btn-outline" style="border-color:#00f0ff; color:#00f0ff;">Cooling Appliance (900W): ON</button>
+            <button id="btn-toggle-server" class="btn btn-sm btn-outline" style="border-color:#00f0ff; color:#00f0ff;">Workstation (450W): ON</button>
+            <button id="btn-toggle-lights" class="btn btn-sm btn-outline" style="border-color:#00f0ff; color:#00f0ff;">Home Lighting (130W): ON</button>
           </div>
 
           <div id="demo-eco-advice" style="padding:0.75rem; background:rgba(0,240,255,0.06); border:1px solid rgba(0,240,255,0.25); border-radius:6px; font-size:0.8125rem; color:#00f0ff;">
-            ☀️ Solar Advisor: Solar generation optimal. Off-peak storage active, advancing UN SDG 7 (Affordable and Clean Energy).
+            ☀️ Solar Advisor: Solar option recommended for high daytime loads, supporting UN SDG 7 (Affordable and Clean Energy).
           </div>
         </div>
 
-        <h4 style="color:#b6ff3b; margin-top:1rem;">Engineering Features:</h4>
+        <h4 style="color:#b6ff3b; margin-top:1rem;">Project Focus:</h4>
         <ul style="list-style:disc; padding-left:1.25rem; font-size:0.875rem; line-height:1.6;">
-          <li><strong>Smart Energy Monitoring:</strong> Real-time power telemetry and load visualization.</li>
-          <li><strong>Solar Energy Advisor:</strong> Intelligent solar advisory analytics guiding users to sustainable energy choices.</li>
-          <li><strong>UN SDG 7 Alignment:</strong> Built for affordable, reliable, and clean energy optimization.</li>
+          <li><strong>Smart Energy Monitoring:</strong> Helps users monitor power usage clearly.</li>
+          <li><strong>Solar Energy Advice:</strong> Provides practical solar energy guidance for clean power adoption.</li>
+          <li><strong>UN SDG 7 Alignment:</strong> Built for Affordable and Clean Energy at Hackathon Project CCL 2.0.</li>
         </ul>
       `,
       init: () => {
@@ -1559,7 +1559,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (btnHvac) {
           btnHvac.addEventListener('click', () => {
             hvacOn = !hvacOn;
-            btnHvac.textContent = `HVAC Unit (900W): ${hvacOn ? 'ON' : 'OFF'}`;
+            btnHvac.textContent = `Cooling Appliance (900W): ${hvacOn ? 'ON' : 'OFF'}`;
             btnHvac.style.borderColor = hvacOn ? '#00f0ff' : '#536980';
             btnHvac.style.color = hvacOn ? '#00f0ff' : '#536980';
             recalculate();
@@ -1569,7 +1569,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (btnServer) {
           btnServer.addEventListener('click', () => {
             serverOn = !serverOn;
-            btnServer.textContent = `Compute Server (450W): ${serverOn ? 'ON' : 'OFF'}`;
+            btnServer.textContent = `Workstation (450W): ${serverOn ? 'ON' : 'OFF'}`;
             btnServer.style.borderColor = serverOn ? '#b6ff3b' : '#536980';
             btnServer.style.color = serverOn ? '#b6ff3b' : '#536980';
             recalculate();
@@ -1579,7 +1579,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (btnLights) {
           btnLights.addEventListener('click', () => {
             lightsOn = !lightsOn;
-            btnLights.textContent = `Lighting Array (130W): ${lightsOn ? 'ON' : 'OFF'}`;
+            btnLights.textContent = `Home Lighting (130W): ${lightsOn ? 'ON' : 'OFF'}`;
             btnLights.style.borderColor = lightsOn ? '#00f0ff' : '#536980';
             btnLights.style.color = lightsOn ? '#00f0ff' : '#536980';
             recalculate();
@@ -1704,7 +1704,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           const stageLogs = [
             "",
-            "Candidate Sandhiya Purusothaman submitted application & resume. Automated skill score: 96% match.",
+            "Candidate Sandhiya Purusothaman submitted application & resume. Status: Application Received.",
             "Recruiter marked candidate as 'Screened'. Sent technical quiz assessment invitation.",
             "Candidate passed technical challenge! Technical interview scheduled with Engineering Lead.",
             "Candidate cleared technical panel. Congratulations! Offer letter generated."
@@ -1784,58 +1784,50 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const paperDetails = {
     ncaci: {
-      badge: "NCACI-26 • NATIONAL CONFERENCE PRESENTATION",
+      badge: "NCACI-26 • 2ND NATIONAL CONFERENCE",
       title: "Adaptive Interfaces in HCI",
       html: `
         <div style="background:#07090f; border:1px solid #172233; border-radius:8px; padding:1.25rem; margin-bottom:1.5rem;">
           <div style="font-size:0.875rem; color:#8ba0b5; margin-bottom:0.5rem;">
-            <strong style="color:#f1f5f9;">Conference:</strong> National Conference on Advances in Computing and Informatics (NCACI-26)
+            <strong style="color:#f1f5f9;">Conference:</strong> 2nd National Conference on Advances in Computational Intelligence (NCACI-26)
           </div>
           <div style="font-size:0.875rem; color:#8ba0b5; margin-bottom:0.5rem;">
-            <strong style="color:#f1f5f9;">Author:</strong> Sandhiya Purusothaman
+            <strong style="color:#f1f5f9;">Venue:</strong> Vinayaka Mission's Kirupananda Variyar Arts and Science College, Salem (28–29 Jan 2026)
+          </div>
+          <div style="font-size:0.875rem; color:#8ba0b5; margin-bottom:0.5rem;">
+            <strong style="color:#f1f5f9;">Paper Title (Certificate):</strong> Adaptive Interfaces Human Computer Interaction (HCI) Design for Personalized User Experiences
           </div>
           <div style="font-size:0.875rem; color:#8ba0b5;">
-            <strong style="color:#f1f5f9;">Research Focus:</strong> Human-Computer Interaction (HCI), Adaptive User Interfaces, Responsive UI Systems
+            <strong style="color:#f1f5f9;">Certificate ID:</strong> NC26-OP-24 &bull; <strong style="color:#f1f5f9;">Author:</strong> Sandhiya Purusothaman
           </div>
         </div>
 
-        <h4 style="color:#00f0ff; margin-top:1rem;">1. Research Context &amp; Objective</h4>
-        <p>Investigates the design, implementation, and evaluation of adaptive user interfaces in Human-Computer Interaction (HCI). Examines how digital interfaces can dynamically adapt their layout, content density, and interaction mechanisms based on user behavior and context.</p>
-
-        <h4 style="color:#00f0ff; margin-top:1rem;">2. Core Contributions</h4>
-        <ul style="list-style:disc; padding-left:1.25rem; margin-top:0.5rem; line-height:1.6;">
-          <li>Analyzed adaptive UI paradigms for improving task completion speed and minimizing user interaction friction.</li>
-          <li>Explored user-centric responsive workflows that streamline navigation across complex software interfaces.</li>
-          <li>Presented research findings at NCACI-26 to academic and industry peers.</li>
-        </ul>
+        <h4 style="color:#00f0ff; margin-top:1rem;">Overview</h4>
+        <p>Presented at the 2nd National Conference on Advances in Computational Intelligence (NCACI-26), focusing on adaptive Human-Computer Interaction (HCI) design for personalized user experiences.</p>
       `
     },
 
     mriet: {
-      badge: "MRIET 2026 • CONFERENCE PRESENTATION",
+      badge: "MRIET-2026 • 3RD NATIONAL CONFERENCE",
       title: "Evaluation of Neural Networks for Predictive Data Analysis",
       html: `
         <div style="background:#07090f; border:1px solid #172233; border-radius:8px; padding:1.25rem; margin-bottom:1.5rem;">
           <div style="font-size:0.875rem; color:#8ba0b5; margin-bottom:0.5rem;">
-            <strong style="color:#f1f5f9;">Conference:</strong> Malla Reddy Institute of Engineering &amp; Technology Conference (MRIET 2026)
+            <strong style="color:#f1f5f9;">Conference:</strong> 3rd National Conference on Multidisciplinary Research and Innovations in Engineering and Technology (MRIET-2026)
           </div>
           <div style="font-size:0.875rem; color:#8ba0b5; margin-bottom:0.5rem;">
-            <strong style="color:#f1f5f9;">Author:</strong> Sandhiya Purusothaman
+            <strong style="color:#f1f5f9;">Venue:</strong> Department of ECE &amp; EEE, Knowledge Institute of Technology, Salem (10 April 2026)
+          </div>
+          <div style="font-size:0.875rem; color:#8ba0b5; margin-bottom:0.5rem;">
+            <strong style="color:#f1f5f9;">Paper Title (Certificate):</strong> An Evaluation of Neural Network Models for Predictive Data Analysis
           </div>
           <div style="font-size:0.875rem; color:#8ba0b5;">
-            <strong style="color:#f1f5f9;">Research Focus:</strong> Neural Networks, Predictive Data Analysis, Machine Learning Model Evaluation
+            <strong style="color:#f1f5f9;">Author:</strong> Sandhiya Purusothaman
           </div>
         </div>
 
-        <h4 style="color:#b6ff3b; margin-top:1rem;">1. Research Context &amp; Objective</h4>
-        <p>Focuses on the comparative evaluation and benchmarking of neural network architectures for predictive data analysis. Analyzes data preprocessing techniques, feature selection strategies, and predictive performance across structured datasets.</p>
-
-        <h4 style="color:#b6ff3b; margin-top:1rem;">2. Empirical Findings &amp; Methodology</h4>
-        <ul style="list-style:disc; padding-left:1.25rem; margin-top:0.5rem; line-height:1.6;">
-          <li>Evaluated model training accuracy, convergence speed, and generalization capacity using Python ML libraries (Pandas, NumPy, Scikit-learn).</li>
-          <li>Assessed neural network efficacy compared with standard regression benchmarks for predictive modeling.</li>
-          <li>Presented research insights at the MRIET 2026 conference.</li>
-        </ul>
+        <h4 style="color:#b6ff3b; margin-top:1rem;">Overview</h4>
+        <p>Presented at MRIET-2026 hosted by Knowledge Institute of Technology, Salem, examining neural network models for predictive data analysis.</p>
       `
     }
   };

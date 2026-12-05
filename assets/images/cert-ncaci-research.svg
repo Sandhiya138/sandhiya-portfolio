@@ -35,7 +35,7 @@
 
   <!-- Conference Title -->
   <text x="400" y="132" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">NCACI-26</text>
-  <text x="400" y="156" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#8ba0b5" text-anchor="middle">National Conference on Advances in Computing &amp; Informatics</text>
+  <text x="400" y="156" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#8ba0b5" text-anchor="middle">2nd National Conference on Advances in Computational Intelligence</text>
 
   <!-- Award Seal / Type -->
   <text x="400" y="210" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="600" fill="#b6ff3b" text-anchor="middle" letter-spacing="3">CERTIFICATE OF PAPER PRESENTATION</text>
