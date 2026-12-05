@@ -1920,7 +1920,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Contact form validation
+  // Contact form validation + mailto handoff (static GitHub Pages site has no server backend)
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -1928,6 +1928,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let isValid = true;
       const nameInput = document.getElementById('sender-name');
       const emailInput = document.getElementById('sender-email');
+      const subjectInput = document.getElementById('sender-subject');
       const messageInput = document.getElementById('sender-message');
 
       document.querySelectorAll('.form-group').forEach(grp => grp.classList.remove('has-error'));
@@ -1956,20 +1957,29 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      const submitBtn = document.getElementById('submit-btn');
-      const originalBtnText = submitBtn.innerHTML;
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = `<span>Sending Message...</span>`;
+      const senderName = nameInput.value.trim();
+      const senderEmail = emailInput.value.trim();
+      const subjectLine = (subjectInput && subjectInput.value.trim())
+        ? subjectInput.value.trim()
+        : `Portfolio Inquiry from ${senderName}`;
+      const bodyText = `Name: ${senderName}\nEmail: ${senderEmail}\n\nMessage:\n${messageInput.value.trim()}`;
 
-      setTimeout(() => {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalBtnText;
+      const mailtoUrl = `mailto:sandhiyadavamani13@gmail.com?subject=${encodeURIComponent(subjectLine)}&body=${encodeURIComponent(bodyText)}`;
+      window.location.href = mailtoUrl;
 
-        formStatus.classList.add('success');
-        formStatus.innerHTML = `<strong>Thank you, ${nameInput.value.trim()}!</strong> Your message has been received. I will reply to <em>${emailInput.value.trim()}</em> shortly.`;
-        
-        contactForm.reset();
-      }, 1000);
+      formStatus.className = 'form-status-banner success';
+      formStatus.textContent = '';
+      const strongEl = document.createElement('strong');
+      strongEl.textContent = `Ready to send, ${senderName}!`;
+      formStatus.appendChild(strongEl);
+      formStatus.appendChild(document.createTextNode(' Your email client should open to send directly to '));
+      const emailLink = document.createElement('a');
+      emailLink.href = 'mailto:sandhiyadavamani13@gmail.com';
+      emailLink.textContent = 'sandhiyadavamani13@gmail.com';
+      emailLink.style.color = 'var(--neon-cyan)';
+      emailLink.style.textDecoration = 'underline';
+      formStatus.appendChild(emailLink);
+      formStatus.appendChild(document.createTextNode('.'));
     });
   }
 

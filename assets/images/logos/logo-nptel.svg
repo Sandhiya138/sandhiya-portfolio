@@ -16,7 +16,7 @@
   <!-- Text -->
   <g transform="translate(120, 44)">
     <text x="0" y="0" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="22" font-weight="800" fill="#b6ff3b" letter-spacing="1.5">NPTEL</text>
-    <text x="0" y="20" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#ffffff">IIT KHARAGPUR &bull; MoE</text>
+    <text x="0" y="20" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#ffffff">IIT KHARAGPUR &#8226; MoE</text>
     <text x="0" y="38" font-family="'Space Grotesk', monospace" font-size="9.5" fill="#00f0ff" letter-spacing="1">ELITE GRADE (75%)</text>
   </g>
 </svg>

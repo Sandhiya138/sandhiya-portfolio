@@ -35,7 +35,7 @@
   <text x="400" y="260" font-family="'Inter', sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">This is proudly awarded to</text>
   
   <text x="400" y="306" font-family="'Space Grotesk', sans-serif" font-size="30" font-weight="800" fill="#00f0ff" text-anchor="middle">Sandhiya Purusothaman</text>
-  <text x="400" y="334" font-family="'Inter', sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">MCA Candidate &bull; Knowledge Institute of Technology, Salem</text>
+  <text x="400" y="334" font-family="'Inter', sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">MCA Candidate &#8226; Knowledge Institute of Technology, Salem</text>
 
   <text x="400" y="372" font-family="'Inter', sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">for successfully completing the internship as</text>
 
